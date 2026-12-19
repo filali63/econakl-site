@@ -154,4 +154,14 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.econakl.com/en/legal.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.econakl.com/legal.html" />
   </url>
+  <url>
+    <loc>https://www.econakl.com/transit.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.econakl.com/transit.html" /><xhtml:link rel="alternate" hreflang="en" href="https://www.econakl.com/en/transit.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://www.econakl.com/transit.html" />
+  </url>
+  <url>
+    <loc>https://www.econakl.com/en/transit.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.econakl.com/transit.html" /><xhtml:link rel="alternate" hreflang="en" href="https://www.econakl.com/en/transit.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://www.econakl.com/transit.html" />
+  </url>
 </urlset>

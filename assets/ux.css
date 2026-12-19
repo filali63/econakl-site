@@ -1,0 +1,9 @@
+/* =====================================================================
+   ECONAKL Transport — ajustements d'affichage (chargé après les styles de la page)
+   ===================================================================== */
+
+/* En-tête : avec le lien Transit, le menu reste sur une ligne entre 981 et 1199 px */
+@media (min-width: 981px) and (max-width: 1199px) {
+  .nav-links { gap: 14px; font-size: 0.84rem; }
+  .nav-actions .btn { white-space: nowrap; padding-inline: 18px; }
+}
