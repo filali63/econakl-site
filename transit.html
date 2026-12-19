@@ -1,0 +1,3459 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Transit et consignation maritime au Maroc | Econakl</title>
+    <meta name="description" content="Transit, dédouanement import et export, consignation de navires, enlèvement au port et livraison sur site partout au Maroc avec nos propres camions." />
+    <link rel="canonical" href="https://www.econakl.com/transit.html" />
+    <link rel="alternate" hreflang="fr" href="https://www.econakl.com/transit.html" />
+    <link rel="alternate" hreflang="en" href="https://www.econakl.com/en/transit.html" />
+    <link rel="alternate" hreflang="x-default" href="https://www.econakl.com/transit.html" />
+    <meta name="theme-color" content="#15191b" />
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+    <link rel="manifest" href="./site.webmanifest" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Econakl Transport" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:locale:alternate" content="en_GB" />
+    <meta property="og:title" content="Transit et consignation maritime au Maroc | Econakl" />
+    <meta property="og:description" content="Transit, dédouanement import et export, consignation de navires, enlèvement au port et livraison sur site partout au Maroc avec nos propres camions." />
+    <meta property="og:url" content="https://www.econakl.com/transit.html" />
+    <meta property="og:image" content="https://www.econakl.com/assets/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Transit et consignation maritime au Maroc | Econakl" />
+    <meta name="twitter:description" content="Transit, dédouanement import et export, consignation de navires, enlèvement au port et livraison sur site partout au Maroc avec nos propres camions." />
+    <meta name="twitter:image" content="https://www.econakl.com/assets/og.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&display=swap" rel="stylesheet" />
+    <style>/* ECONAKL Transport — feuille de base (mise en page et composants).
+   Les styles de la direction artistique (anthracite, jaune, Inter, angles droits)
+   sont dans enhance.css, chargée après ce fichier.
+   Nettoyée le 2026-11-09 : plus de transitions, animations, flous, ombres portées,
+   coins arrondis ni blocs morts (carte à épingles, dévoilement des scénarios). */
+
+:root {
+  --ink: #15191b;
+  --ink-2: #23292c;
+  --cream: #ffffff;
+  --cream-2: #f2f3f0;
+  --lime: #f2c12b;
+  --yellow: #f2c12b;
+  --yellow-2: #ffd44a;
+  --sage: #8b9396;
+  --sage-2: #5b6266;
+  --sand: #d9dddc;
+  --white: #ffffff;
+  --line: rgba(21, 25, 27, 0.14);
+  --glass: rgba(255, 255, 255, 0.56);
+  --glass-dark: rgba(21, 25, 27, 0.46);
+  --shadow: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background: var(--ink);
+  color: var(--ink);
+  letter-spacing: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.site-shell {
+  min-height: 100vh;
+  background: var(--cream);
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+  overflow: hidden;
+}
+
+.container {
+  width: min(1320px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  padding: 14px 0;
+  background: rgba(255, 255, 255, 0.74);
+}
+
+.nav-inner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+
+.nav-pill {
+  min-height: 58px;
+  width: min(820px, calc(100vw - 420px));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  padding: 0 24px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 0;
+  background: rgba(91, 98, 102, 0.45);
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.nav-pill:hover,
+.nav-pill:focus-within {
+  width: min(1180px, calc(100vw - 96px));
+  padding-inline: 34px;
+  background: transparent;
+  border-color: rgba(242, 193, 43, 0.4);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--yellow);
+  font-size: 1.42rem;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+}
+
+.brand-word {
+  color: var(--yellow);
+  font-weight: 600;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.nav-links a {
+  opacity: 0.92;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  opacity: 1;
+  text-decoration: underline;
+  text-underline-offset: 7px;
+}
+
+.nav-links a.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 40px;
+  min-height: 34px;
+  padding: 7px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.34);
+  border-radius: 0;
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--white);
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+}
+
+.nav-links a.lang-switch:hover,
+.nav-links a.lang-switch:focus-visible {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.nav-actions {
+  position: absolute;
+  right: 0;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.nav-actions .btn {
+  min-height: 54px;
+}
+
+.nav-toggle {
+  display: none;
+}
+
+.hero {
+  position: relative;
+  min-height: calc(100vh - 126px);
+  display: grid;
+  align-items: center;
+  padding: 76px 0 104px;
+  isolation: isolate;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.86fr) minmax(420px, 1.14fr);
+  gap: 56px;
+  align-items: center;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  border: 1px solid rgba(21, 25, 27, 0.46);
+  border-radius: 0;
+  padding: 6px 12px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--ink);
+  background: rgba(255, 255, 255, 0.38);
+}
+
+.eyebrow::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 0;
+  background: var(--ink);
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+.hero h1 {
+  margin: 26px 0 22px;
+  max-width: 660px;
+  font-size: clamp(3.8rem, 6.6vw, 7.5rem);
+  line-height: 0.95;
+  font-weight: 600;
+  letter-spacing: -0.055em;
+}
+
+.word-reveal span {
+  display: inline-block;
+}
+
+.highlight {
+  color: var(--ink);
+  background: none;
+  padding: 0 0.04em;
+}
+
+.lead {
+  max-width: 560px;
+  color: rgba(21, 25, 27, 0.84);
+  font-size: clamp(1.08rem, 1.4vw, 1.28rem);
+  line-height: 1.42;
+  font-weight: 600;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px;
+  margin-top: 32px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 58px;
+  border: 1px solid transparent;
+  border-radius: 0;
+  padding: 0 24px;
+  font-size: 0.98rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: var(--yellow);
+  color: var(--ink);
+}
+
+.btn-primary:hover {
+  background: var(--yellow-2);
+}
+
+.btn-light {
+  background: var(--white);
+  color: var(--ink);
+}
+
+.btn-link {
+  min-height: 42px;
+  border-radius: 0;
+  border-bottom: 1px solid currentColor;
+  padding: 0;
+  color: var(--ink);
+}
+
+.hero-visual {
+  position: relative;
+  min-height: 620px;
+}
+
+.hero-photo {
+  position: absolute;
+  inset: 72px 0 36px 60px;
+  overflow: hidden;
+  border-radius: 2px;
+}
+
+.hero-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: none;
+}
+
+.glass-card {
+  border: 1px solid rgba(255, 255, 255, 0.52);
+  background: var(--glass);
+}
+
+.hero-card {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: min(440px, 72%);
+  border-radius: 2px;
+  padding: 24px;
+}
+
+.hero-card .mini-label,
+.glass-panel .mini-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 18px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.hero-card .mini-label::before,
+.glass-panel .mini-label::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 0;
+  background: var(--ink);
+}
+
+.hero-card strong {
+  display: block;
+  font-size: clamp(2.6rem, 4vw, 4.4rem);
+  line-height: 0.9;
+  letter-spacing: -0.06em;
+  font-weight: 600;
+}
+
+.hero-card p {
+  margin: 12px 0 0;
+  color: rgba(21, 25, 27, 0.74);
+  font-weight: 600;
+}
+
+.floating-card {
+  position: absolute;
+  right: 12px;
+  top: 18px;
+  width: 330px;
+  border-radius: 2px;
+  padding: 14px;
+  display: grid;
+  grid-template-columns: 92px 1fr;
+  gap: 14px;
+  align-items: center;
+}
+
+.floating-card img {
+  width: 92px;
+  height: 92px;
+  object-fit: cover;
+  border-radius: 2px;
+}
+
+.floating-card h3 {
+  margin: 0 0 8px;
+  font-size: 1rem;
+  letter-spacing: -0.02em;
+}
+
+.floating-card p {
+  margin: 0;
+  color: rgba(21, 25, 27, 0.7);
+  font-size: 0.88rem;
+  line-height: 1.35;
+}
+
+.section {
+  padding: 96px 0;
+}
+
+.section.alt {
+  background: var(--cream-2);
+}
+
+.section.dark {
+  background: var(--ink);
+  color: var(--cream);
+}
+
+.section-header {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(260px, 0.55fr);
+  gap: 40px;
+  align-items: end;
+  margin-bottom: 42px;
+}
+
+.kicker {
+  display: block;
+  margin-bottom: 14px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: rgba(21, 25, 27, 0.64);
+}
+
+.dark .kicker {
+  color: rgba(255, 255, 255, 0.62);
+}
+
+.section h2,
+.page-hero h1 {
+  margin-bottom: 0;
+  max-width: 820px;
+  font-size: clamp(2.8rem, 5.2vw, 5.9rem);
+  line-height: 0.96;
+  font-weight: 600;
+  letter-spacing: -0.055em;
+}
+
+.section-header p {
+  margin-bottom: 0;
+  color: rgba(21, 25, 27, 0.68);
+  font-size: 1.04rem;
+  line-height: 1.5;
+  font-weight: 600;
+}
+
+.dark .section-header p {
+  color: rgba(255, 255, 255, 0.68);
+}
+
+.grid {
+  display: grid;
+  gap: 22px;
+}
+
+.grid-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.grid-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.service-card,
+.panel,
+.product-card,
+.contact-card {
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.58);
+  overflow: hidden;
+}
+
+.service-card:hover,
+.panel:hover,
+.product-card:hover,
+.contact-card:hover,
+.timeline-step:hover,
+.office-card:hover {
+  border-color: rgba(242, 193, 43, 0.5);
+}
+
+.service-card {
+  min-height: 420px;
+  display: flex;
+  flex-direction: column;
+}
+
+.service-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+.service-body {
+  padding: 24px;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 32px;
+  padding: 0 11px;
+  border: 1px solid rgba(242, 193, 43, 0.58);
+  border-radius: 0;
+  color: var(--ink);
+  background: rgba(242, 193, 43, 0.22);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.service-card h3,
+.panel h3,
+.product-card h3,
+.contact-card h3 {
+  margin: 18px 0 10px;
+  color: var(--ink);
+  font-size: clamp(1.4rem, 2.1vw, 2rem);
+  line-height: 1;
+  letter-spacing: -0.04em;
+  font-weight: 600;
+}
+
+.service-card p,
+.panel p,
+.product-card p,
+.contact-card p {
+  margin-bottom: 0;
+  color: rgba(21, 25, 27, 0.68);
+  line-height: 1.5;
+  font-weight: 600;
+}
+
+.glass-stage {
+  position: relative;
+  overflow: hidden;
+  min-height: 620px;
+  border-radius: 2px;
+  background: #e6e8e6;
+}
+
+.glass-stage > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.48;
+}
+
+.glass-panel {
+  position: relative;
+  z-index: 1;
+  margin: 54px;
+  min-height: 510px;
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(360px, 0.82fr);
+  column-gap: clamp(32px, 6vw, 96px);
+  align-content: center;
+  border-radius: 2px;
+  padding: clamp(28px, 5vw, 64px);
+  color: var(--white);
+  background: var(--glass-dark);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+}
+
+.glass-panel h2 {
+  max-width: 600px;
+  color: var(--white);
+  font-size: clamp(2.4rem, 4.2vw, 4.7rem);
+}
+
+.glass-panel p {
+  max-width: 470px;
+  color: rgba(255, 255, 255, 0.84);
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.callout-grid {
+  grid-column: 2;
+  grid-row: 1 / span 3;
+  align-self: end;
+  width: 100%;
+  display: grid;
+  gap: 14px;
+}
+
+.callout {
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 2px;
+  padding: 18px;
+  background: rgba(255, 255, 255, 0.16);
+  color: var(--white);
+}
+
+.callout:first-child {
+  border-color: rgba(242, 193, 43, 0.46);
+  background: rgba(242, 193, 43, 0.16);
+}
+
+.callout span {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.callout strong {
+  font-size: 1.35rem;
+  letter-spacing: -0.03em;
+}
+
+.metric-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.metric {
+  border-radius: 2px;
+  padding: 28px;
+  background: rgba(255, 255, 255, 0.6);
+  border: 1px solid var(--line);
+}
+
+.metric:nth-child(even) {
+  background: rgba(242, 193, 43, 0.24);
+}
+
+.metric strong {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--ink);
+  font-size: clamp(2.4rem, 4vw, 4.8rem);
+  line-height: 0.88;
+  letter-spacing: -0.06em;
+  font-weight: 600;
+}
+
+.metric span {
+  color: rgba(21, 25, 27, 0.66);
+  font-weight: 600;
+}
+
+.product-row {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 22px;
+  align-items: stretch;
+}
+
+.product-card {
+  min-height: 520px;
+  position: relative;
+  padding: 36px;
+  background: rgba(255, 255, 255, 0.64);
+}
+
+.product-card.featured {
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  gap: 22px;
+}
+
+.product-card img {
+  width: 100%;
+  height: 100%;
+  min-height: 360px;
+  object-fit: cover;
+  border-radius: 2px;
+}
+
+.route-stack {
+  display: grid;
+  gap: 14px;
+}
+
+.route {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  padding: 14px 16px;
+  background: rgba(255, 255, 255, 0.46);
+  color: rgba(21, 25, 27, 0.72);
+  font-weight: 600;
+}
+
+.route strong {
+  color: var(--ink);
+}
+
+.partner-strip {
+  display: grid;
+  grid-template-columns: 0.9fr 1.4fr;
+  gap: 22px;
+  align-items: stretch;
+}
+
+.partner-logos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.partner-logo {
+  min-height: 112px;
+  display: grid;
+  place-items: center;
+  border-radius: 2px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.58);
+  color: var(--ink);
+  font-size: clamp(1.1rem, 2.2vw, 2rem);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  text-align: center;
+  padding: 14px;
+}
+
+.partner-logo img {
+  max-width: 150px;
+  max-height: 58px;
+  object-fit: contain;
+}
+
+.partner-logo span {
+  display: block;
+}
+
+.partner-logo.yellow {
+  background: rgba(242, 193, 43, 0.32);
+  border-color: rgba(242, 193, 43, 0.62);
+}
+
+.customer-story-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-flow: dense;
+  gap: 18px;
+}
+
+.customer-story {
+  position: relative;
+  min-height: 170px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 2px;
+  padding: 34px 26px 26px;
+  isolation: isolate;
+  border: 1px solid rgba(242, 193, 43, 0.2);
+  background: linear-gradient(rgba(21, 25, 27, 0.84), rgba(21, 25, 27, 0.84)),
+    var(--story-image);
+  background-size: cover;
+  background-position: center;
+}
+
+.customer-story::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: none;
+  opacity: 0.72;
+}
+
+.customer-logo {
+  width: min(260px, 82%);
+  height: 110px;
+  display: grid;
+  place-items: center;
+  border-radius: 2px;
+  padding: 18px;
+  background: rgba(255, 255, 255, 0.84);
+  border: 1px solid rgba(255, 255, 255, 0.66);
+}
+
+.customer-logo img {
+  max-width: 178px;
+  max-height: 64px;
+  object-fit: contain;
+}
+
+.customer-logo.text-logo {
+  color: var(--ink);
+  font-size: clamp(1.4rem, 3vw, 2.6rem);
+  font-weight: 600;
+  letter-spacing: -0.05em;
+}
+
+.story-content {
+  max-width: none;
+  margin-top: 24px;
+  width: 100%;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  color: var(--cream);
+}
+
+.story-content h3 {
+  max-width: 100%;
+  margin: 18px 0 14px;
+  color: var(--cream);
+  font-size: clamp(1.85rem, 2.45vw, 3.45rem);
+  line-height: 1;
+  letter-spacing: -0.055em;
+}
+
+.story-content p {
+  max-width: 100%;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.78);
+  font-weight: 600;
+  line-height: 1.48;
+  font-size: clamp(0.9rem, 1.05vw, 1.05rem);
+}
+
+.story-rail {
+  --story-image: url("https://images.unsplash.com/photo-1474487548417-781cb71495f3?q=80&w=1600&auto=format&fit=crop");
+}
+
+.story-retail {
+  --story-image: url("https://images.unsplash.com/photo-1601598851547-4302969d0614?q=80&w=1600&auto=format&fit=crop");
+}
+
+.story-port {
+  --story-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Tanger_Med_port.jpg/1280px-Tanger_Med_port.jpg");
+}
+
+.story-industry {
+  --story-image: url("https://images.unsplash.com/photo-1513828583688-c52646db42da?q=80&w=1600&auto=format&fit=crop");
+}
+
+.story-btp {
+  --story-image: url("https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1600&auto=format&fit=crop");
+}
+
+.story-energy {
+  --story-image: url("https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?q=80&w=1600&auto=format&fit=crop");
+}
+
+.world-map-card {
+  position: relative;
+  min-height: 640px;
+  border-radius: 2px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--cream-2);
+}
+
+.world-map-card:hover {
+  border-color: rgba(242, 193, 43, 0.62);
+}
+
+.world-map-card.is-empty::after {
+  content: "Les corridors strategiques sont concus par mission, pas dessines comme des points au hasard.";
+  position: absolute;
+  right: 28px;
+  top: 28px;
+  max-width: 330px;
+  border-radius: 0;
+  padding: 12px 16px;
+  background: rgba(255, 255, 255, 0.64);
+  border: 1px solid rgba(242, 193, 43, 0.34);
+  color: rgba(21, 25, 27, 0.74);
+  font-size: 0.82rem;
+  line-height: 1.35;
+  font-weight: 600;
+  z-index: 2;
+}
+
+html[lang="en"] .world-map-card.is-empty::after {
+  content: "Strategic corridors are designed per mission, not drawn as random dots.";
+}
+
+.world-map-card img {
+  position: absolute;
+  inset: 6% 4%;
+  width: 92%;
+  height: 88%;
+  object-fit: contain;
+  opacity: 0.45;
+}
+
+.map-overlay {
+  position: absolute;
+  inset: 0;
+  background: none;
+  pointer-events: none;
+}
+
+.map-info {
+  position: absolute;
+  left: 34px;
+  bottom: 34px;
+  width: min(430px, calc(100% - 68px));
+  border-radius: 2px;
+  padding: 24px;
+  background: rgba(255, 255, 255, 0.62);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+}
+
+.map-info h3 {
+  margin: 0 0 8px;
+  font-size: clamp(1.7rem, 2.8vw, 2.8rem);
+  line-height: 0.98;
+  letter-spacing: -0.05em;
+}
+
+.map-info p {
+  margin: 0;
+  color: rgba(21, 25, 27, 0.68);
+  line-height: 1.45;
+  font-weight: 600;
+}
+
+.timeline {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.timeline-step {
+  position: relative;
+  min-height: 230px;
+  border-radius: 2px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.58);
+  padding: 24px;
+}
+
+.timeline-step strong {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  margin-bottom: 22px;
+  border-radius: 0;
+  background: var(--yellow);
+  color: var(--ink);
+}
+
+.timeline-step h3 {
+  margin: 0 0 10px;
+}
+
+.timeline-step p {
+  color: rgba(21, 25, 27, 0.66);
+  font-weight: 600;
+}
+
+.marketing-band {
+  position: relative;
+  border-radius: 2px;
+  padding: clamp(28px, 5vw, 68px);
+  background: var(--ink);
+  color: var(--cream);
+  overflow: hidden;
+}
+
+.marketing-band::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(rgba(21, 25, 27, 0.88), rgba(21, 25, 27, 0.88)),
+    var(--band-image, url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=2200&auto=format&fit=crop"));
+  background-size: cover;
+  background-position: center;
+  opacity: 0.88;
+}
+
+.band-road {
+  --band-image: url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=2200&auto=format&fit=crop");
+}
+
+.band-port {
+  --band-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Tanger_Med_port.jpg/1280px-Tanger_Med_port.jpg");
+}
+
+.band-warehouse {
+  --band-image: url("https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=2200&auto=format&fit=crop");
+}
+
+.band-office {
+  --band-image: url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?q=80&w=2200&auto=format&fit=crop");
+}
+
+.marketing-band::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: none;
+  pointer-events: none;
+}
+
+.marketing-band > * {
+  position: relative;
+  z-index: 1;
+}
+
+.marketing-band h2 {
+  color: var(--cream);
+}
+
+.marketing-band p {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.marketing-band .timeline-step {
+  background: rgba(242, 243, 240, 0.58);
+  border-color: rgba(255, 255, 255, 0.24);
+}
+
+.office-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.office-card {
+  border-radius: 2px;
+  padding: 24px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.58);
+}
+
+.office-card h3 {
+  margin: 0 0 10px;
+}
+
+.office-card p {
+  margin: 0;
+  color: rgba(21, 25, 27, 0.66);
+  font-weight: 600;
+}
+
+.coverage-layout {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 22px;
+  align-items: stretch;
+}
+
+.city-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.city-card {
+  border-radius: 2px;
+  padding: 22px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.58);
+}
+
+.city-card:hover {
+  border-color: rgba(242, 193, 43, 0.54);
+}
+
+.city-card h3 {
+  margin: 0 0 8px;
+  font-size: 1.2rem;
+}
+
+.city-card p {
+  margin: 0;
+  color: rgba(21, 25, 27, 0.66);
+  font-size: 0.94rem;
+  line-height: 1.45;
+  font-weight: 600;
+}
+
+.route-highlight-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.route-highlight {
+  position: relative;
+  min-height: 210px;
+  overflow: hidden;
+  border-radius: 2px;
+  padding: 22px;
+  display: grid;
+  align-content: end;
+  border: 1px solid rgba(242, 193, 43, 0.22);
+  background: linear-gradient(rgba(21, 25, 27, 0.78), rgba(21, 25, 27, 0.78)),
+    var(--route-image);
+  background-size: cover;
+  background-position: center;
+}
+
+.route-highlight:hover {
+  border-color: rgba(242, 193, 43, 0.62);
+}
+
+.route-highlight span {
+  width: max-content;
+  max-width: 100%;
+  margin-bottom: 12px;
+  border-radius: 0;
+  padding: 7px 10px;
+  background: var(--yellow);
+  color: var(--ink);
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.route-highlight h3 {
+  margin: 0 0 8px;
+  color: var(--cream);
+  font-size: 1.08rem;
+}
+
+.route-highlight p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.76);
+  font-size: 0.88rem;
+  line-height: 1.42;
+  font-weight: 600;
+}
+
+.route-casa {
+  --route-image: url("https://images.unsplash.com/photo-1519003722824-194d4455a60c?q=80&w=1000&auto=format&fit=crop");
+}
+
+.route-port {
+  --route-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Tanger_Med_port.jpg/1280px-Tanger_Med_port.jpg");
+}
+
+.route-warehouse {
+  --route-image: url("https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=1000&auto=format&fit=crop");
+}
+
+.route-dashboard {
+  --route-image: url("https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1000&auto=format&fit=crop");
+}
+
+.route-road {
+  --route-image: url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1000&auto=format&fit=crop");
+}
+
+.route-table-wrap {
+  overflow-x: auto;
+  border-radius: 2px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.58);
+}
+
+.route-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 720px;
+}
+
+.route-table th,
+.route-table td {
+  padding: 20px 22px;
+  text-align: left;
+  border-bottom: 1px solid rgba(21, 25, 27, 0.1);
+  line-height: 1.45;
+}
+
+.route-table th {
+  background: rgba(21, 25, 27, 0.94);
+  color: var(--cream);
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.route-table tr:nth-child(even) td {
+  background: rgba(242, 193, 43, 0.08);
+}
+
+.route-table td {
+  color: rgba(21, 25, 27, 0.74);
+  font-weight: 600;
+}
+
+.route-table td strong {
+  color: var(--ink);
+}
+
+.visual-strip {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 22px;
+}
+
+.visual-tile {
+  position: relative;
+  min-height: 420px;
+  overflow: hidden;
+  border-radius: 2px;
+  border: 1px solid var(--line);
+}
+
+.visual-tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.visual-caption {
+  position: absolute;
+  left: 24px;
+  right: 24px;
+  bottom: 24px;
+  border-radius: 2px;
+  padding: 18px;
+  background: rgba(255, 255, 255, 0.68);
+  border: 1px solid rgba(255, 255, 255, 0.62);
+}
+
+.visual-caption h3 {
+  margin: 0 0 6px;
+}
+
+.visual-caption p {
+  margin: 0;
+  color: rgba(21, 25, 27, 0.68);
+  font-weight: 600;
+}
+
+.page-hero {
+  position: relative;
+  min-height: 480px;
+  display: grid;
+  align-items: end;
+  padding: 88px 0 64px;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.page-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: rgba(12, 17, 20, 0.74);
+}
+
+.page-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.18;
+  z-index: -2;
+}
+
+.page-hero p {
+  max-width: 690px;
+  margin: 22px 0 0;
+  color: rgba(21, 25, 27, 0.7);
+  font-size: 1.12rem;
+  line-height: 1.5;
+  font-weight: 600;
+}
+
+.panel {
+  padding: 30px;
+}
+
+.dark .panel {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.14);
+  color: var(--cream);
+}
+
+.dark .panel h3 {
+  color: var(--cream);
+}
+
+.dark .panel p {
+  color: rgba(255, 255, 255, 0.68);
+}
+
+.feature-list {
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 12px;
+  color: rgba(21, 25, 27, 0.72);
+  font-weight: 600;
+}
+
+.feature-list li {
+  display: flex;
+  gap: 10px;
+}
+
+.feature-list a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: rgba(21, 25, 27, 0.28);
+  text-underline-offset: 4px;
+}
+
+.feature-list a:hover,
+.feature-list a:focus-visible {
+  text-decoration-color: currentColor;
+}
+
+.feature-list li::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  flex: 0 0 auto;
+  margin-top: 8px;
+  border-radius: 0;
+  background: var(--ink);
+}
+
+.dark .feature-list {
+  color: rgba(255, 255, 255, 0.76);
+}
+
+.dark .feature-list li::before {
+  background: var(--lime);
+}
+
+.form {
+  display: grid;
+  gap: 14px;
+}
+
+.form input,
+.form select,
+.form textarea {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.68);
+  color: var(--ink);
+  padding: 16px 18px;
+}
+
+.form textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.form input:focus,
+.form select:focus,
+.form textarea:focus {
+  border-color: rgba(242, 193, 43, 0.82);
+}
+
+.form-status {
+  display: none;
+  margin: 2px 0 0;
+  border: 1px solid rgba(21, 25, 27, 0.14);
+  border-radius: 2px;
+  background: rgba(242, 193, 43, 0.28);
+  color: var(--ink);
+  padding: 12px 14px;
+  font-size: 0.92rem;
+  line-height: 1.35;
+  font-weight: 600;
+}
+
+.form-status.is-visible {
+  display: block;
+}
+
+.footer {
+  background: var(--ink);
+  color: var(--cream);
+  padding: 64px 0 34px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr repeat(4, 1fr);
+  gap: 34px;
+}
+
+.footer p,
+.footer li,
+.footer a {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.footer h4 {
+  margin: 0 0 16px;
+  font-size: 0.86rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.footer ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 10px;
+}
+
+.footer-bottom {
+  margin-top: 42px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  color: rgba(255, 255, 255, 0.62);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 980px) {
+  .container {
+    width: min(100% - 28px, 720px);
+  }
+
+  .nav-inner {
+    position: relative;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .nav-pill {
+    flex: 1;
+    justify-content: space-between;
+    width: auto;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .nav-pill:hover,
+  .nav-pill:focus-within {
+    width: auto;
+    padding-inline: 18px;
+  }
+
+  .nav-links {
+    display: flex;
+    flex: 0 0 100%;
+    justify-content: flex-start;
+    gap: 8px;
+    overflow-x: auto;
+    padding: 0 0 8px;
+    scrollbar-width: none;
+    color: rgba(255, 255, 255, 0.96);
+    font-size: 0.84rem;
+  }
+
+  .nav-links::-webkit-scrollbar {
+    display: none;
+  }
+
+  .nav-links a {
+    flex: 0 0 auto;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 0;
+    padding: 9px 11px;
+    background: rgba(255, 255, 255, 0.08);
+    text-decoration: none;
+  }
+
+  .has-mobile-nav .nav-links {
+    position: absolute;
+    top: calc(100% + 10px);
+    left: 14px;
+    right: 14px;
+    z-index: 60;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+    max-height: min(70vh, 420px);
+    overflow: auto;
+    border: 1px solid rgba(21, 25, 27, 0.16);
+    border-radius: 2px;
+    background: rgba(255, 255, 255, 0.98);
+    color: var(--ink);
+    padding: 12px;
+    /* Fermé : retiré de l'affichage, de l'ordre de tabulation et de l'arbre d'accessibilité */
+    visibility: hidden;
+  }
+
+  .has-mobile-nav .nav-links a {
+    color: var(--ink);
+    border-color: rgba(21, 25, 27, 0.12);
+    background: rgba(255, 255, 255, 0.7);
+    padding: 13px 14px;
+  }
+
+  .has-mobile-nav.mobile-nav-open .nav-links {
+    visibility: visible;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    flex: 0 0 46px;
+    border: 1px solid rgba(255, 255, 255, 0.38);
+    border-radius: 0;
+    background: rgba(255, 255, 255, 0.14);
+    color: var(--white);
+    cursor: pointer;
+  }
+
+  .nav-toggle-lines,
+  .nav-toggle-lines::before,
+  .nav-toggle-lines::after {
+    display: block;
+    width: 19px;
+    height: 2px;
+    border-radius: 0;
+    background: currentColor;
+  }
+
+  .nav-toggle-lines {
+    position: relative;
+  }
+
+  .nav-toggle-lines::before,
+  .nav-toggle-lines::after {
+    content: "";
+    position: absolute;
+    left: 0;
+  }
+
+  .nav-toggle-lines::before {
+    transform: translateY(-6px);
+  }
+
+  .nav-toggle-lines::after {
+    transform: translateY(6px);
+  }
+
+  .mobile-nav-open .nav-toggle-lines {
+    background: transparent;
+  }
+
+  .mobile-nav-open .nav-toggle-lines::before {
+    transform: rotate(45deg);
+  }
+
+  .mobile-nav-open .nav-toggle-lines::after {
+    transform: rotate(-45deg);
+  }
+
+  .nav-actions {
+    position: static;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 54px 0 82px;
+  }
+
+  .hero-grid,
+  .grid-2,
+  .grid-3,
+  .product-row,
+  .product-card.featured,
+  .coverage-layout,
+  .route-highlight-grid,
+  .visual-strip,
+  .section-header,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-visual {
+    min-height: 520px;
+  }
+
+  .hero-photo {
+    inset: 30px 0 78px;
+  }
+
+  .floating-card {
+    width: min(330px, 86%);
+    right: 12px;
+  }
+
+  .hero-card {
+    width: min(430px, 88%);
+  }
+
+  .metric-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .partner-strip,
+  .partner-logos,
+  .customer-story-grid,
+  .timeline,
+  .office-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .world-map-card {
+    min-height: 520px;
+  }
+
+  .city-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .glass-panel {
+    grid-template-columns: 1fr;
+    margin: 22px;
+    min-height: 560px;
+  }
+
+  .callout-grid {
+    position: static;
+    width: 100%;
+    margin-top: 30px;
+  }
+}
+
+@media (max-width: 640px) {
+  .site-shell {
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+  }
+
+  .nav-actions .btn {
+    min-height: 46px;
+    padding: 0 16px;
+  }
+
+  .nav-pill {
+    min-height: 50px;
+    padding: 0 18px;
+  }
+
+  .brand {
+    font-size: 1.18rem;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.85rem, 15vw, 4.8rem);
+    letter-spacing: -0.045em;
+  }
+
+  .page-hero {
+    min-height: 400px;
+    padding: 72px 0 48px;
+  }
+
+  .page-hero h1,
+  .section h2 {
+    font-size: clamp(2.25rem, 12vw, 3.5rem);
+    letter-spacing: -0.045em;
+  }
+
+  .actions {
+    align-items: stretch;
+  }
+
+  .actions .btn {
+    width: 100%;
+  }
+
+  .hero-visual {
+    min-height: 440px;
+  }
+
+  .floating-card {
+    grid-template-columns: 70px 1fr;
+  }
+
+  .floating-card img {
+    width: 70px;
+    height: 70px;
+  }
+
+  .metric-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding: 70px 0;
+  }
+
+  .glass-stage {
+    border-radius: 2px;
+  }
+
+  .glass-panel {
+    border-radius: 2px;
+    padding: 24px;
+  }
+}
+
+/* =====================================================================
+   ECONAKL Transport — direction artistique (alignée sur Econakl Équipement)
+   Chargée après site.css.
+   Anthracite #15191b · jaune #f2c12b (survol #ffd44a) · blanc · gris pâle #f2f3f0
+   Texte secondaire #5b6266 · filets #d9dddc · bordures de champs #8a9396 (3,1:1)
+   Inter (titres 550, interlettrage serré) · angles 0–2 px.
+   Interdits : vert, verre/flou, dégradé décoratif, ombre portée décorative,
+   coins arrondis, animations et transitions, pastilles « hi-tech ».
+   Les seuls dégradés restants sont des voiles anthracite qui garantissent la
+   lisibilité du texte posé sur une photo.
+
+   Sommaire
+   01. Jetons
+   02. Base et garde-fous (mouvement, focus)
+   03. Accessibilité (lien d'évitement, sr-only)
+   04. Logo
+   05. En-tête et navigation bureau
+   06. Boutons
+   07. Sur-titres, titres, textes
+   08. Sections et rythme
+   09. Haut de page accueil (photo plein cadre)
+   10. Haut de page des pages intérieures
+   11. Bande jaune de chiffres
+   12. Cartes, étiquettes, listes
+   13. Bloc méthode (photo + anthracite)
+   14. Scénarios sectoriels
+   15. Bandeau sombre « pourquoi »
+   16. Carte réseau, villes, cartes photo, secteurs
+   17. Tableaux
+   18. Formulaires (contact simple et devis structuré)
+   18b. FAQ, scénario engins
+   19. Pied de page
+   20. Barre de contact mobile (si présente dans le HTML)
+   21. Tablette et mobile ≤ 980 px (dont menu mobile)
+   22. Mobile ≤ 640 px
+   23. Petits écrans ≤ 400 px
+   ===================================================================== */
+
+
+/* ---------- 01. Jetons ---------- */
+:root {
+  --ink: #15191b;
+  --yellow: #f2c12b;
+  --yellow-2: #ffd44a;
+  --pale: #f2f3f0;
+  --body: #5b6266;
+  --muted-on-dark: #b8c0c1;   /* 9,6:1 sur anthracite */
+  --border: #d9dddc;          /* filets décoratifs */
+  --field-border: #8a9396;    /* bordure des champs : 3,1:1 sur blanc */
+  --error: #b3261e;           /* 6:1 sur blanc */
+  --focus: var(--ink);        /* couleur de l'anneau de focus, redéfinie sur fond sombre */
+  /* Alias des jetons hérités de site.css */
+  --cream: #ffffff;
+  --cream-2: var(--pale);
+  --line: var(--border);
+  --glass: #ffffff;
+  --glass-dark: var(--ink);
+  --shadow: none;
+}
+
+/* Fonds sombres : l'anneau de focus passe au jaune (10,5:1 sur anthracite) */
+.navbar, .footer, .hero, .page-hero, .section.dark, .glass-panel, .marketing-band,
+.customer-story, .route-highlight, .contact-bar, .dark .panel {
+  --focus: var(--yellow);
+}
+
+
+/* ---------- 02. Base et garde-fous ---------- */
+html { scroll-behavior: auto; }
+body { background: #fff; color: var(--ink); font-family: Inter, Arial, Helvetica, sans-serif; }
+.site-shell { background: #fff; }
+p { color: inherit; }
+
+/* Garde-fou « aucune animation » : !important volontaire, pour neutraliser
+   toute transition ou animation ajoutée plus tard (y compris par un tiers). */
+*:not(.intro):not(.intro *), *:not(.intro *)::before, *:not(.intro *)::after { animation: none !important; transition: none !important; }
+
+/* Focus clavier : un seul style, contrasté (≥ 3:1) sur tous les fonds */
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+main:focus, main:focus-visible { outline: none; }
+
+/* Rien ne bouge au survol : seule la bordure change */
+.service-card:hover, .panel:hover, .product-card:hover, .contact-card:hover,
+.timeline-step:hover, .office-card:hover, .city-card:hover { border-color: var(--ink); }
+
+
+/* ---------- 03. Accessibilité ---------- */
+.skip-link {
+  position: absolute; left: 16px; top: -100px; z-index: 100;
+  padding: 12px 18px; background: var(--yellow); color: var(--ink);
+  font-weight: 600; text-decoration: none;
+}
+.skip-link:focus { top: 12px; }
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+
+/* ---------- 04. Logo : trois barres jaunes inclinées ---------- */
+.brand { display: inline-flex; align-items: center; gap: 12px; color: #fff; font-size: 25px; font-weight: 600; letter-spacing: -1px; line-height: 1; text-decoration: none; }
+.brand-mark { display: flex; flex-direction: column; gap: 5px; width: 24px; transform: skew(-16deg); }
+.brand-mark i { display: block; width: 24px; height: 6px; background: var(--yellow); }
+.brand-mark i:nth-child(2) { width: 18px; }
+.brand-text small { display: block; margin-top: 8px; font-size: 8px; font-weight: 600; letter-spacing: 0.42em; color: var(--yellow); }
+.brand-word { color: inherit; font-weight: inherit; letter-spacing: inherit; }
+
+
+/* ---------- 05. En-tête et navigation bureau ---------- */
+.topbar { display: none; }
+.navbar { position: sticky; top: 0; z-index: 50; padding: 0; background: var(--ink); border-bottom: 1px solid rgba(255, 255, 255, 0.13); }
+.nav-inner { justify-content: space-between; min-height: 90px; gap: 42px; }
+.nav-pill, .nav-pill:hover, .nav-pill:focus-within {
+  width: auto; flex: 1; min-height: 0; padding: 0; border: 0; border-radius: 0;
+  background: transparent; justify-content: flex-start; gap: 56px; color: #fff;
+}
+.nav-links { gap: 32px; font-size: 14px; font-weight: 500; }
+.nav-links a { color: #fff; opacity: 0.78; padding: 6px 0; }
+.nav-links a:hover, .nav-links a.active, .nav-links a[aria-current="page"] {
+  opacity: 1; text-decoration: none; box-shadow: inset 0 -2px 0 var(--yellow); /* soulignement, pas une ombre */
+}
+.nav-links a.lang-switch { border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 0; background: transparent; color: #fff; opacity: 1; min-height: 30px; padding: 4px 10px; box-shadow: none; }
+.nav-links a.lang-switch:hover { background: #fff; color: var(--ink); }
+.nav-links .nav-cta { display: none; }   /* bouton devis du menu : mobile seulement */
+.nav-actions { position: static; }
+.nav-toggle { border-radius: 0; background: transparent; border-color: rgba(255, 255, 255, 0.5); color: #fff; }
+.nav-toggle-lines, .nav-toggle-lines::before, .nav-toggle-lines::after { border-radius: 0; }
+
+
+/* ---------- 06. Boutons : rectangulaires, flèche ↗ ---------- */
+.btn { border-radius: 0; min-height: 53px; padding: 15px 23px; gap: 25px; font-size: 14px; font-weight: 600; line-height: 1.4; }
+.btn-primary, .btn-primary:hover { background: var(--yellow); color: var(--ink); }
+.btn-primary:hover { background: var(--yellow-2); }
+.btn-primary::after, .btn-light::after { content: "↗"; font-size: 15px; line-height: 1; }
+.btn-light { background: var(--ink); color: #fff; }
+.btn-light:hover { background: #000; }
+.dark .btn-light, .section.dark .btn-light { background: var(--yellow); color: var(--ink); }
+.dark .btn-light:hover, .section.dark .btn-light:hover { background: var(--yellow-2); }
+.btn-link { min-height: 0; padding: 12px 0; gap: 35px; border-bottom: 1px solid var(--field-border); color: var(--ink); font-size: 14px; font-weight: 500; display: inline-flex; justify-content: space-between; }
+.btn-link:hover { border-bottom-color: var(--ink); }
+.btn-link::after { content: "→"; }
+.section.dark .btn-link { color: #fff; border-bottom-color: rgba(255, 255, 255, 0.5); }
+
+
+/* ---------- 07. Sur-titres, titres, textes ---------- */
+.eyebrow, .kicker {
+  display: inline-flex; align-items: center; gap: 13px; width: auto; margin-bottom: 0;
+  padding: 0; border: 0; border-radius: 0; background: none;
+  font-size: 12px; font-weight: 600; letter-spacing: 0.13em; text-transform: uppercase; color: var(--body);
+}
+.eyebrow::before, .kicker::before { content: ""; flex: none; width: 30px; height: 1px; border-radius: 0; background: var(--yellow); }
+.dark .kicker, .section.dark .kicker, .marketing-band .kicker, .hero .eyebrow, .page-hero .eyebrow { color: var(--yellow); }
+.mini-label { letter-spacing: 0.13em; font-weight: 600; font-size: 11px; }
+.hero-card .mini-label::before, .glass-panel .mini-label::before { width: 22px; height: 1px; border-radius: 0; background: var(--yellow); }
+
+h1, h2, h3 { font-family: Inter, Arial, Helvetica, sans-serif; }
+.section h2, .page-hero h1 { margin-top: 18px; max-width: 820px; font-size: clamp(38px, 4.1vw, 64px); font-weight: 550; line-height: 1.09; letter-spacing: -0.05em; }
+.service-card h3, .panel h3, .product-card h3, .contact-card h3 { font-size: clamp(21px, 1.7vw, 24px); line-height: 1.15; font-weight: 600; letter-spacing: -0.03em; }
+.city-card h3, .timeline-step h3 { font-weight: 600; letter-spacing: -0.03em; }
+.timeline-step h3 { font-size: 19px; }
+/* Titre de carte balisé h2 pour respecter la hiérarchie (h1 → h2), affiché comme un h3 */
+.section h2.h3, .panel h2.h3, h2.h3 { margin: 18px 0 10px; max-width: none; font-size: clamp(21px, 1.7vw, 24px); font-weight: 600; line-height: 1.15; letter-spacing: -0.03em; }
+
+.section-header { grid-template-columns: minmax(0, 1fr) minmax(260px, 390px); gap: 70px; align-items: end; margin-bottom: 45px; }
+.section-header p, .section p { color: var(--body); }
+.section-header p { line-height: 1.75; }
+.lead, .section p, .section-header p, .glass-panel p, .hero-card p, .metric span,
+.service-card p, .panel p, .product-card p, .contact-card p, .city-card p, .timeline-step p,
+.office-card p, .map-info p, .visual-caption p, .story-content p, .route-highlight p { font-weight: 400; }
+
+
+/* ---------- 08. Sections et rythme ---------- */
+.section { padding: 108px 0; background: #fff; }
+.section.alt { background: var(--pale); }
+.section.dark { background: var(--ink); color: #fff; }
+.section.dark p, .section.dark .section-header p { color: var(--muted-on-dark); }
+/* Deux sections de même fond qui se suivent : on supprime le double blanc */
+.section:not(.alt):not(.dark) + .section:not(.alt):not(.dark),
+.section.alt + .section.alt { padding-top: 0; }
+
+
+/* ---------- 09. Haut de page accueil : photo plein cadre assombrie ---------- */
+.hero { position: relative; min-height: calc(100svh - 90px); max-height: 1060px; display: flex; align-items: flex-end; padding: 160px 0 110px; background: #202527; color: #fff; overflow: hidden; }
+.hero > .container, .hero-grid { position: static; display: block; width: min(1550px, 92%); }
+.hero-visual { position: absolute; inset: 0; min-height: 0; z-index: 0; }
+.hero-photo { position: absolute; inset: 0; border-radius: 0; }
+.hero-photo img { width: 100%; height: 100%; object-fit: cover; }
+/* Voile de lisibilité : ≥ 4,5:1 pour le texte même sur une photo très claire */
+.hero-photo::after {
+  display: block; content: ""; position: absolute; inset: 0;
+  background:
+    linear-gradient(90deg, rgba(12, 17, 20, 0.88), rgba(12, 17, 20, 0.72) 65%, rgba(12, 17, 20, 0.3)),
+    linear-gradient(rgba(12, 17, 20, 0.2), transparent 55%, rgba(12, 17, 20, 0.7));
+}
+.hero-card, .floating-card { display: none; }
+.hero-grid > div:first-child { position: relative; z-index: 2; max-width: 860px; }
+.hero h1 { margin: 27px 0 0; max-width: 1000px; color: #fff; font-size: clamp(54px, 6.4vw, 104px); font-weight: 550; line-height: 1.03; letter-spacing: -0.065em; }
+.hero .highlight { background: none; color: var(--yellow); padding: 0; }
+.hero .lead { margin-top: 28px; max-width: 520px; color: #e2e5e4; font-size: 18px; line-height: 1.65; }
+.hero .actions { margin-top: 36px; gap: 12px; }
+.hero .btn-link { min-height: 53px; padding: 15px 23px; border: 1px solid rgba(255, 255, 255, 0.5); color: #fff; }
+.hero .btn-link:hover { border-color: #fff; }
+
+
+/* ---------- 10. Haut de page des pages intérieures ---------- */
+.page-hero { background: var(--ink); color: #fff; border-radius: 0; }
+.page-bg { opacity: 1; object-fit: cover; }
+/* Photo pleine opacité sous un voile anthracite : texte ≥ 4,5:1 sur toute photo */
+.page-hero::before { background: linear-gradient(90deg, rgba(12, 17, 20, 0.88), rgba(12, 17, 20, 0.74) 60%, rgba(12, 17, 20, 0.45)); }
+.page-hero h1 { color: #fff; }
+.page-hero p { max-width: 690px; color: #e2e5e4; font-size: 18px; line-height: 1.65; font-weight: 400; }
+.page-hero .btn-link { color: #fff; border-bottom-color: rgba(255, 255, 255, 0.5); }
+.page-hero .btn-link:hover { border-bottom-color: #fff; }
+/* Page 404 */
+.error-hero { min-height: min(720px, calc(100svh - 190px)); }
+.error-hero .actions { margin-top: 36px; }
+.page-hero .error-alt { margin-top: 40px; font-size: 15px; color: var(--muted-on-dark); }
+.error-alt a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+
+
+/* ---------- 11. Bande jaune de chiffres ---------- */
+.metric-strip { gap: 0; background: var(--yellow); border: 0; border-radius: 0; overflow: hidden; }
+.metric, .metric:nth-child(even) { background: transparent; border: 0; border-right: 1px solid rgba(21, 25, 27, 0.15); border-radius: 0; padding: 30px 28px; }
+.metric:last-child { border-right: 0; }
+.metric strong { font-family: Inter, Arial, sans-serif; font-size: clamp(34px, 3.4vw, 48px); font-weight: 600; letter-spacing: -0.05em; color: var(--ink); }
+.metric span { color: var(--ink); font-weight: 500; }
+/* La section qui porte la bande devient elle-même la bande, pleine largeur */
+.section.alt:has(> .metric-strip) { padding: 0; background: var(--yellow); }
+.section.alt > .metric-strip .metric:first-child { padding-left: 0; }
+
+
+/* ---------- 12. Cartes, étiquettes, listes ---------- */
+.service-card, .panel, .product-card, .contact-card, .city-card, .timeline-step, .office-card, .route-table-wrap {
+  background: #fff; border: 1px solid var(--border); border-radius: 2px;
+}
+.service-card { min-height: 0; }
+.service-card img { height: 250px; width: 100%; object-fit: cover; }
+.service-body { padding: 26px 28px 30px; }
+.dark .panel { background: rgba(255, 255, 255, 0.06); border-color: rgba(255, 255, 255, 0.16); }
+.dark .panel p { color: var(--muted-on-dark); }
+
+/* Étiquettes : texte en majuscules espacées, pas de pastille */
+.chip {
+  display: inline-block; width: auto; min-height: 0; padding: 0; border: 0; border-radius: 0; background: none;
+  color: var(--body); font-size: 12px; font-weight: 600; letter-spacing: 0.13em; text-transform: uppercase;
+  justify-self: start; align-self: flex-start;
+}
+.section.dark .chip, .dark .chip, .marketing-band .chip { color: var(--yellow); }
+
+.feature-list { color: var(--ink); font-weight: 400; }
+.feature-list li::before { width: 7px; height: 7px; background: var(--yellow); border-radius: 0; }
+.dark .feature-list { color: #fff; }
+.timeline-step strong { min-width: 42px; width: auto; padding: 0 8px; border-radius: 0; background: var(--yellow); color: var(--ink); font-size: 13px; font-weight: 600; letter-spacing: 0.04em; }
+
+
+/* ---------- 13. Bloc méthode : photo à gauche, texte sur anthracite ---------- */
+.glass-stage { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); min-height: 0; background: var(--ink); border-radius: 0; overflow: hidden; }
+.glass-stage > img { position: relative; inset: auto; width: 100%; height: 100%; min-height: 560px; object-fit: cover; opacity: 1; }
+.glass-panel { margin: 0; min-height: 0; min-width: 0; padding: 85px 12%; background: var(--ink); border: 0; border-radius: 0; grid-template-columns: 1fr; color: #fff; }
+.glass-panel h2 { font-size: clamp(34px, 3.4vw, 54px); font-weight: 550; line-height: 1.08; letter-spacing: -0.05em; margin-bottom: 18px; }
+.glass-panel p { color: var(--muted-on-dark); }
+.glass-panel .mini-label { color: var(--yellow); }
+.callout-grid { grid-column: 1; grid-row: auto; margin-top: 32px; }
+.callout, .callout:first-child { background: transparent; border: 0; border-top: 1px solid rgba(255, 255, 255, 0.18); border-radius: 0; padding: 18px 0; }
+.callout span { color: var(--yellow); font-weight: 600; letter-spacing: 0.13em; font-size: 12px; }
+.callout strong { color: #fff; font-weight: 500; }
+
+
+/* ---------- 14. Scénarios sectoriels ---------- */
+.customer-story {
+  min-height: 400px; align-items: flex-start; padding: 32px; border: 0; border-radius: 2px;
+  /* voile uni (lisibilité), pas un dégradé décoratif */
+  background: linear-gradient(rgba(21, 25, 27, 0.84), rgba(21, 25, 27, 0.84)), var(--story-image);
+  background-size: cover; background-position: center;
+}
+.customer-story::before { display: none; }
+.customer-logo { width: auto; height: auto; padding: 0; background: none; border: 0; border-radius: 0; display: block; }
+.customer-logo.text-logo { color: var(--yellow); font-size: 12px; font-weight: 600; letter-spacing: 0.13em; text-transform: uppercase; }
+.story-content { margin-top: 14px; }
+.story-content .chip { display: none; }
+.story-content h3 { margin: 18px 0 14px; color: #fff; font-size: clamp(26px, 2.2vw, 34px); font-weight: 550; line-height: 1.08; letter-spacing: -0.04em; }
+.story-content p { color: var(--muted-on-dark); }
+
+
+/* ---------- 15. Bandeau sombre « pourquoi » ---------- */
+.marketing-band { background: var(--ink); border-radius: 0; }
+.marketing-band::before { background-image: linear-gradient(rgba(21, 25, 27, 0.88), rgba(21, 25, 27, 0.88)), var(--band-image, none); opacity: 1; }
+.marketing-band::after { display: none; }
+.marketing-band h2, .marketing-band h3 { color: #fff; }
+.marketing-band p { color: var(--muted-on-dark); }
+/* Étapes et cartes du bandeau : colonnes à filet, texte clair sur anthracite */
+.marketing-band .timeline-step, .marketing-band .panel {
+  background: transparent; border: 0; border-top: 1px solid rgba(255, 255, 255, 0.2); border-radius: 0;
+  min-height: 0; padding: 22px 0 0;
+}
+.marketing-band .panel:hover, .marketing-band .timeline-step:hover { border-top-color: var(--yellow); }
+
+
+/* ---------- 16. Carte réseau, villes, cartes photo, secteurs ---------- */
+.world-map-card { background: var(--pale); border: 0; border-radius: 0; }
+.world-map-card.is-empty::after { content: "Chaque itinéraire est étudié mission par mission."; border-radius: 0; background: #fff; border: 0; border-left: 4px solid var(--yellow); font-weight: 500; }
+.map-overlay { background: none; }
+.map-info, .visual-caption { background: #fff; border: 0; border-left: 4px solid var(--yellow); border-radius: 0; }
+.map-info h3 { font-weight: 550; letter-spacing: -0.04em; }
+.visual-tile { border-radius: 0; }
+.visual-tile img, .product-card img, .glass-stage > img { object-fit: cover; }
+.product-card img { min-width: 0; border-radius: 0; }
+.route { border-radius: 0; background: #fff; border-color: var(--border); font-weight: 500; }
+
+.route-highlight {
+  border: 0; border-radius: 0; align-content: start;
+  background: linear-gradient(rgba(21, 25, 27, 0.78), rgba(21, 25, 27, 0.78)), var(--route-image);
+  background-size: cover; background-position: center;
+}
+.route-highlight span { background: none; padding: 0; border-radius: 0; color: var(--yellow); font-size: 12px; font-weight: 600; letter-spacing: 0.13em; }
+.route-highlight h3 { color: #fff; font-weight: 600; }
+.route-highlight p { color: var(--muted-on-dark); }
+
+.partner-logo, .partner-logo.yellow { border-radius: 2px; background: #fff; border: 1px solid var(--border); font-size: clamp(20px, 1.8vw, 28px); font-weight: 550; letter-spacing: -0.04em; }
+.partner-logo.yellow { border-left: 4px solid var(--yellow); }
+.partner-logo img { filter: none; }
+
+
+/* ---------- 17. Tableaux ---------- */
+.route-table th { background: var(--ink); color: #fff; font-weight: 600; font-size: 12px; letter-spacing: 0.13em; }
+.route-table td { color: var(--body); font-weight: 400; border-bottom-color: var(--border); }
+.route-table td strong { color: var(--ink); font-weight: 600; }
+.route-table tr:nth-child(even) td { background: var(--pale); }
+.route-table-wrap:focus-visible { outline-offset: 2px; }
+
+
+/* ---------- 18. Formulaires ---------- */
+.form input, .form select, .form textarea {
+  min-height: 48px; padding: 13px 15px; border: 1px solid var(--field-border); border-radius: 2px;
+  background: #fff; color: var(--ink); font-size: 16px; /* 16 px : pas de zoom auto sur iOS */
+}
+.form input[type="checkbox"], .form input[type="radio"] { width: 20px; height: 20px; min-height: 0; padding: 0; flex: none; margin: 2px 0 0; accent-color: var(--ink); }
+.form input:hover, .form select:hover, .form textarea:hover { border-color: var(--ink); }
+.form input:focus, .form select:focus, .form textarea:focus { border-color: var(--ink); box-shadow: none; }
+.form input::placeholder, .form textarea::placeholder { color: #6b7276; }  /* 4,9:1 sur blanc */
+.form [aria-invalid="true"] { border-color: var(--error); box-shadow: inset 0 0 0 1px var(--error); }
+.form .chip { justify-self: start; }
+
+/* Libellés : deux structures acceptées
+   <label class="field" for="…">Libellé</label><input id="…">            (contact simple)
+   <div class="field"><label for="…">Libellé</label><input id="…"></div>   (devis structuré)
+   <label class="field"><span>Libellé</span><input></label>                (variante enveloppante) */
+.field { display: grid; gap: 6px; }
+.form label.field, .field > label, .field > span, .field-label { font-size: 14px; font-weight: 500; color: var(--ink); line-height: 1.4; }
+.form label.field { margin-bottom: -8px; }
+.field-help, .form .field-help { margin: -6px 0 0; font-size: 13px; color: var(--body); }
+.form-note, .form .form-note { margin: 0; font-size: 13px; line-height: 1.5; color: var(--body); }
+.form-note a, .form .field-help a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+
+.check { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; line-height: 1.45; color: var(--ink); cursor: pointer; }
+
+.form-quote fieldset.form-block, .form fieldset { min-width: 0; margin: 0; padding: 20px 0 0; border: 0; border-top: 1px solid var(--border); display: grid; gap: 14px; }
+.form-quote legend, .form fieldset legend {
+  display: inline-flex; align-items: center; gap: 13px; padding: 0 0 4px;
+  font-size: 12px; font-weight: 600; letter-spacing: 0.13em; text-transform: uppercase; color: var(--body);
+}
+.form-quote legend::before, .form fieldset legend::before { content: ""; width: 30px; height: 1px; background: var(--yellow); }
+.form-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.form-row-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); align-items: end; }
+.form .btn { justify-self: start; border: 0; }
+.form .btn[disabled] { opacity: 0.6; cursor: progress; }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; opacity: 0; }
+
+/* Message d'état du formulaire (aide, erreur, confirmation) */
+.form-status { display: none; margin: 0; padding: 14px 16px; border: 0; border-left: 4px solid var(--yellow); border-radius: 0; background: var(--pale); color: var(--ink); font-size: 15px; font-weight: 400; line-height: 1.5; }
+.form-status.is-visible { display: block; }
+.form-status.is-error { border-left-color: var(--error); }
+.form-status a { color: var(--ink); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+
+/* Page contact : le formulaire de devis, long, prend la colonne large */
+@media (min-width: 981px) {
+  .grid-2:has(> .form-quote) { grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); align-items: start; }
+}
+
+
+/* FAQ (details/summary) : lignes à filet, ouverture instantanée */
+.faq { max-width: 860px; border-top: 1px solid var(--border); }
+.faq details { border-bottom: 1px solid var(--border); }
+.faq summary {
+  display: flex; align-items: center; justify-content: space-between; gap: 24px;
+  min-height: 64px; padding: 18px 0; cursor: pointer; list-style: none;
+  color: var(--ink); font-size: 18px; font-weight: 500; line-height: 1.4; letter-spacing: -0.01em;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; flex: none; width: 24px; text-align: center; color: var(--ink); font-size: 22px; font-weight: 400; line-height: 1; }
+.faq details[open] > summary::after { content: "−"; }
+.faq summary:hover { text-decoration: underline; text-decoration-color: var(--yellow); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+.faq summary:focus-visible { outline-offset: 2px; }
+.faq details p { max-width: 720px; margin: 0 0 22px; color: var(--body); line-height: 1.7; }
+.section.dark .faq, .section.dark .faq details { border-color: rgba(255, 255, 255, 0.18); }
+.section.dark .faq summary, .section.dark .faq summary::after { color: #fff; }
+
+/* Scénario « engins » : même image que BTP pour l'instant (photos à remplacer) */
+.x-story-engins { --story-image: url("https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1600&auto=format&fit=crop"); }
+
+
+/* ---------- 19. Pied de page ---------- */
+.footer { background: var(--ink); color: #fff; border-top: 1px solid rgba(255, 255, 255, 0.13); padding: 75px 0 28px; }
+.footer p, .footer li, .footer a { color: var(--muted-on-dark); }
+.footer a:hover { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.footer h4, .footer h2.footer-title, .footer .footer-title {
+  margin: 0 0 16px; color: var(--yellow); font-size: 12px; font-weight: 600; letter-spacing: 0.13em; text-transform: uppercase; line-height: 1.4;
+}
+.footer .brand { color: #fff; }
+.footer-grid > div:first-child p { margin-top: 22px; max-width: 300px; }
+/* Liens dans une ligne de texte : soulignés pour se distinguer du texte (WCAG 1.4.1) */
+.footer-bottom { color: rgba(255, 255, 255, 0.7); }
+.footer-bottom a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.footer > .footer-bottom:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+
+
+/* ---------- 20. Barre de contact mobile (n'agit que si .contact-bar existe) ---------- */
+.contact-bar { display: none; }
+
+
+/* ---------- 21. Tablette et mobile ≤ 980 px ---------- */
+@media (min-width: 981px) {
+  .product-card.featured { grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr); }
+}
+
+@media (max-width: 980px) {
+  /* En-tête : logo à gauche, puis bouton devis et bouton menu à droite */
+  .nav-inner { position: static; min-height: 72px; gap: 10px; align-items: center; justify-content: flex-start; }
+  .nav-pill, .nav-pill:hover, .nav-pill:focus-within { display: contents; }
+  .nav-inner .brand { order: 0; margin-right: auto; }
+  .nav-actions { order: 1; position: static; }
+  .nav-toggle { order: 2; }
+  .nav-actions .btn { min-height: 44px; padding: 0 14px; gap: 10px; font-size: 13px; }
+  .nav-actions .btn::after { display: none; }
+
+  /* Bouton menu : 46 × 46, carré, trois traits droits */
+  .nav-toggle { width: 46px; height: 46px; flex: 0 0 46px; border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 0; background: transparent; color: #fff; }
+  .nav-toggle:hover { border-color: #fff; }
+
+  /* Panneau du menu : pleine largeur, opaque, sous l'en-tête */
+  .has-mobile-nav .nav-links {
+    top: 100%; left: 0; right: 0; max-height: calc(100vh - 72px); max-height: calc(100svh - 72px); overflow: auto;
+    gap: 0; padding: 8px 16px 24px; border: 0; border-top: 1px solid rgba(255, 255, 255, 0.13); border-bottom: 1px solid rgba(255, 255, 255, 0.25); border-radius: 0;
+    background: var(--ink); color: #fff; font-size: 16px;
+  }
+  .has-mobile-nav .nav-links a {
+    display: flex; align-items: center; min-height: 52px; padding: 0; color: #fff; opacity: 0.85; background: transparent;
+    border: 0; border-bottom: 1px solid rgba(255, 255, 255, 0.1); border-radius: 0; box-shadow: none;
+  }
+  .has-mobile-nav .nav-links a:focus-visible { outline-offset: -3px; }
+  .has-mobile-nav .nav-links a.active, .has-mobile-nav .nav-links a[aria-current="page"] { opacity: 1; color: var(--yellow); box-shadow: none; }
+  .has-mobile-nav .nav-links a.lang-switch { justify-content: flex-start; min-width: 0; font-size: 16px; letter-spacing: 0; min-height: 52px; padding: 0; border: 0; border-bottom: 1px solid rgba(255, 255, 255, 0.1); opacity: 0.85; }
+  .has-mobile-nav .nav-links a.lang-switch:hover { background: transparent; color: #fff; }
+  .has-mobile-nav .nav-links a.nav-cta {
+    justify-content: space-between; margin-top: 18px; min-height: 53px; padding: 0 20px;
+    background: var(--yellow); color: var(--ink); opacity: 1; font-weight: 600; border: 0;
+    --focus: #fff;
+  }
+  .has-mobile-nav .nav-links a.nav-cta:focus-visible { outline-offset: 3px; }
+  .has-mobile-nav .nav-links a.nav-cta::after { content: "↗"; }
+
+  /* Barre de contact fixe (si présente) */
+  .contact-bar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr);
+    background: var(--ink); border-top: 1px solid rgba(255, 255, 255, 0.13); padding-bottom: env(safe-area-inset-bottom);
+  }
+  .contact-bar a { min-height: 56px; display: flex; align-items: center; justify-content: center; gap: 8px; padding: 0 8px; color: #fff; font-size: 15px; font-weight: 600; text-decoration: none; border-right: 1px solid rgba(255, 255, 255, 0.13); }
+  .contact-bar a:last-child { border-right: 0; }
+  .contact-bar a.is-primary { background: var(--yellow); color: var(--ink); --focus: var(--ink); }
+  .contact-bar a.is-primary::after { content: "↗"; }
+  .contact-bar a:focus-visible { outline-offset: -5px; }
+  body:has(.contact-bar) { padding-bottom: calc(56px + env(safe-area-inset-bottom)); }
+
+  /* Haut de page */
+  .hero { min-height: 640px; padding: 120px 0 64px; }
+  .hero-photo::after { background: rgba(12, 17, 20, 0.74); }
+  .page-hero::before { background: rgba(12, 17, 20, 0.76); }
+
+  .section-header { grid-template-columns: 1fr; gap: 18px; }
+
+  /* Bloc méthode : une colonne, sans débordement */
+  .glass-stage { grid-template-columns: minmax(0, 1fr); }
+  .glass-stage > img { min-height: 260px; height: 260px; }
+  .glass-panel { margin: 0; min-height: 0; padding: 44px 8%; }
+
+  /* Carte réseau : une colonne */
+  .product-card.featured { grid-template-columns: minmax(0, 1fr); }
+  .product-card.featured img { width: 100%; height: 220px; min-height: 220px; }
+
+  /* Bande de chiffres : 2 × 2 */
+  .metric-strip { grid-template-columns: 1fr 1fr; }
+  .metric, .metric:nth-child(even) { padding: 22px 16px; border-right: 0; border-bottom: 1px solid rgba(21, 25, 27, 0.15); }
+  .metric:nth-child(odd) { border-right: 1px solid rgba(21, 25, 27, 0.15); }
+  .metric:nth-last-child(-n+2) { border-bottom: 0; }
+  .section.alt > .metric-strip .metric:nth-child(odd) { padding-left: 0; }
+
+  .city-grid, .route-highlight-grid { grid-template-columns: 1fr 1fr; }
+  .customer-story { min-height: 0; padding: 26px; }
+  .timeline-step { min-height: 0; }
+}
+
+
+/* ---------- 22. Mobile ≤ 640 px ---------- */
+@media (max-width: 640px) {
+  .brand { font-size: 21px; }
+  .hero { min-height: 600px; padding: 110px 0 48px; }
+  .hero h1 { font-size: clamp(42px, 12vw, 56px); letter-spacing: -0.055em; }
+  .hero .lead, .page-hero p { font-size: 16px; }
+  .section { padding: 72px 0; }
+  .section h2, .page-hero h1 { font-size: clamp(32px, 9vw, 40px); }
+  .glass-panel h2 { font-size: clamp(30px, 8.5vw, 38px); }
+  .service-card img { height: 200px; }
+  .metric strong { font-size: 30px; }
+
+  .city-grid { gap: 10px; }
+  .city-card { padding: 16px; }
+  .route-highlight-grid { grid-template-columns: 1fr; }
+
+  /* Tableaux : chaque ligne devient une fiche, plus de défilement horizontal */
+  .route-table { min-width: 0; }
+  .route-table thead { display: none; }
+  .route-table, .route-table tbody, .route-table tr, .route-table td { display: block; width: 100%; }
+  .route-table tr { border-bottom: 1px solid var(--border); }
+  .route-table tr:nth-child(n) td { padding: 3px 18px; border: 0; background: transparent; }
+  .route-table td:first-child { padding-top: 18px; color: var(--ink); font-weight: 600; }
+  .route-table td:last-child { padding-bottom: 18px; }
+  .route-table tr:nth-child(even) { background: var(--pale); }
+
+  /* Formulaire */
+  .form-row { grid-template-columns: minmax(0, 1fr); }
+  .form-row-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .form .btn { justify-self: stretch; }
+
+  /* Pied de page : deux colonnes, la marque sur toute la largeur */
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px 20px; }
+  .footer-grid > div:first-child { grid-column: 1 / -1; }
+}
+
+
+/* ---------- 23. Petits écrans ≤ 400 px ---------- */
+@media (max-width: 400px) {
+  .container { width: calc(100% - 32px); }
+  .brand { gap: 10px; font-size: 19px; }
+  .brand-mark { width: 20px; gap: 4px; }
+  .brand-mark i { width: 20px; height: 5px; }
+  .brand-mark i:nth-child(2) { width: 15px; }
+  .nav-actions .btn { padding: 0 11px; font-size: 12.5px; }
+}
+@media (max-width: 359px) {
+  /* Trop étroit pour logo + devis + menu : le devis reste dans le menu (.nav-cta) */
+  .navbar:has(.nav-cta) .nav-actions { display: none; }
+}
+
+
+/* ---------- 24. Éléments de signature : dessin technique, carte des axes, finitions ---------- */
+
+/* 24.1 Haut de page : barre basse (secteurs + lien de défilement) */
+.hero-bottom {
+  position: absolute; z-index: 2; left: 4%; right: 4%; bottom: 28px;
+  display: flex; align-items: center; justify-content: space-between; gap: 24px;
+  color: #e1e4e1; font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase;
+}
+.hero-bottom a { display: inline-flex; align-items: center; gap: 10px; padding: 10px 13px; border: 1px solid rgba(255, 255, 255, 0.45); color: #fff; text-decoration: none; }
+.hero-bottom a::after { content: "↓"; font-size: 14px; letter-spacing: 0; }
+.hero-bottom a:hover { border-color: #fff; }
+
+/* 24.2 Dessin technique du convoi (les quatre mesures) */
+.gabarit { border-top: 1px solid rgba(255, 255, 255, 0.13); }
+.gabarit-layout { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 64px; align-items: center; }
+.gabarit-figure { margin: 0; padding: 30px 26px 18px; border: 1px solid rgba(255, 255, 255, 0.16); }
+.gabarit-figure figcaption, .map-figure figcaption { margin-top: 16px; color: var(--muted-on-dark); font-size: 13px; line-height: 1.5; }
+.gabarit-svg { display: block; width: 100%; height: auto; }
+.gb-l { fill: none; stroke: #e8ebea; stroke-width: 2; stroke-linejoin: round; }
+.gb-ground { stroke: rgba(255, 255, 255, 0.4); stroke-width: 2; stroke-dasharray: 2 9; }
+.gb-load { fill: rgba(242, 193, 43, 0.13); stroke: var(--yellow); stroke-width: 2.5; stroke-linejoin: round; }
+.gb-load-t { fill: none; stroke: rgba(242, 193, 43, 0.6); stroke-width: 1.5; }
+.gb-lash { stroke: #e8ebea; stroke-width: 1.5; stroke-dasharray: 6 4; }
+.gb-dim line { stroke: #fff; stroke-width: 1; opacity: 0.75; }
+.gb-arrow { fill: #fff; }
+.gb-board { fill: var(--yellow); }
+.gb-mark rect { fill: var(--yellow); }
+.gb-mark text { fill: var(--ink); font: 700 22px Inter, Arial, sans-serif; }
+.gb-cap { fill: var(--muted-on-dark); font: 600 14px Inter, Arial, sans-serif; letter-spacing: 0.13em; text-transform: uppercase; }
+.gabarit-list { list-style: none; margin: 0 0 34px; padding: 0; }
+.gabarit-list li { display: grid; grid-template-columns: 38px minmax(0, 1fr); gap: 20px; padding: 20px 0; border-top: 1px solid rgba(255, 255, 255, 0.18); }
+.gabarit-list li:last-child { border-bottom: 1px solid rgba(255, 255, 255, 0.18); }
+.gb-key { display: grid; place-items: center; width: 38px; height: 38px; background: var(--yellow); color: var(--ink); font-weight: 700; font-size: 16px; }
+.gabarit-list h3 { margin: 0 0 4px; color: #fff; font-size: 19px; font-weight: 600; letter-spacing: -0.02em; }
+.gabarit-list p { margin: 0; font-size: 15px; line-height: 1.6; }
+
+/* 24.3 Bande jaune pleine largeur, accolée au dessin */
+.x-band { background: var(--yellow); padding: 0; }
+.x-band .metric:first-child { padding-left: 0; }
+
+/* 24.4 Méthode en version claire (accueil) : colonnes à filet sur fond pâle */
+.marketing-band.band-light { background: transparent; padding: 0; overflow: visible; color: var(--ink); --focus: var(--ink); }
+.marketing-band.band-light::before { display: none; }
+.marketing-band.band-light h2, .marketing-band.band-light h3 { color: var(--ink); }
+.marketing-band.band-light p { color: var(--body); }
+.marketing-band.band-light .timeline-step { border-top: 2px solid var(--ink); padding-top: 24px; }
+.marketing-band.band-light .timeline-step:hover { border-top-color: var(--ink); }
+
+/* 24.5 Carte schématique des axes */
+.map-figure { margin: 0; padding: 30px 28px 22px; background: var(--ink); }
+.map-svg { display: block; width: 100%; height: auto; max-height: 640px; }
+.mp-coast { fill: none; stroke: rgba(255, 255, 255, 0.62); stroke-width: 1.4; stroke-linejoin: round; stroke-linecap: round; }
+.mp-route { fill: none; stroke: var(--yellow); stroke-width: 2.6; stroke-linejoin: round; stroke-linecap: round; }
+.mp-dot { fill: #fff; }
+.mp-base { fill: var(--yellow); stroke: var(--ink); stroke-width: 2; }
+.mp-label { fill: #fff; font: 500 13px Inter, Arial, sans-serif; }
+.mp-label-base { font-weight: 700; font-size: 15px; }
+.mp-sub { fill: var(--yellow); font: 600 10px Inter, Arial, sans-serif; letter-spacing: 0.13em; text-transform: uppercase; }
+.mp-sea { fill: #8d979a; font: 500 10px Inter, Arial, sans-serif; letter-spacing: 0.16em; text-transform: uppercase; }
+.map-layout { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1fr); gap: 70px; align-items: center; }
+.map-layout h2 { margin-top: 18px; }
+.map-layout p { margin-top: 22px; max-width: 440px; line-height: 1.75; }
+.map-layout .map-figure { max-width: 620px; width: 100%; justify-self: end; }
+.coverage-layout + .actions { margin-top: 34px; }
+
+/* 24.6 Appel final : grand titre et liseré de signalisation « convoi exceptionnel » */
+main > .section.dark:last-child { position: relative; padding: 128px 0 118px; }
+main > .section.dark:last-child::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 10px;
+  background: repeating-linear-gradient(-45deg, var(--yellow) 0 14px, var(--ink) 14px 28px);
+}
+main > .section.dark:last-child .section-header { grid-template-columns: 1fr; gap: 26px; margin-bottom: 40px; }
+main > .section.dark:last-child h2 { max-width: 1100px; font-size: clamp(44px, 6vw, 86px); font-weight: 500; line-height: 1.03; letter-spacing: -0.06em; }
+main > .section.dark:last-child .section-header p { max-width: 560px; font-size: 18px; }
+
+@media (max-width: 980px) {
+  .gabarit-layout, .map-layout { grid-template-columns: 1fr; gap: 36px; }
+  .map-layout .map-figure { justify-self: stretch; max-width: none; }
+  .hero-bottom { position: relative; left: auto; right: auto; bottom: auto; width: min(1550px, 92%); margin: 44px auto 0; }
+  .hero { flex-direction: column; align-items: stretch; justify-content: flex-end; }
+  main > .section.dark:last-child { padding: 92px 0 84px; }
+}
+@media (max-width: 640px) {
+  .gabarit-figure { padding: 18px 12px 12px; }
+  .map-figure { padding: 18px 14px 14px; }
+  .hero-bottom a { display: none; }
+  .x-band .metric:first-child { padding-left: 28px; }
+  main > .section.dark:last-child h2 { font-size: clamp(36px, 10.5vw, 46px); }
+}
+
+/* 24.7 Finitions */
+::selection { background: var(--yellow); color: var(--ink); }
+[id] { scroll-margin-top: 110px; }
+/* Tuiles secteurs : la photo reste visible en bas, le texte garde un fond sombre (lisibilité) */
+.customer-story {
+  background: linear-gradient(rgba(21, 25, 27, 0.9) 0, rgba(21, 25, 27, 0.86) 62%, rgba(21, 25, 27, 0.42) 100%), var(--story-image);
+  background-size: cover; background-position: center; min-height: 430px;
+}
+.story-rail { --story-image: url("https://images.unsplash.com/photo-1474487548417-781cb71495f3?q=70&w=900&auto=format&fit=crop"); }
+.story-industry { --story-image: url("https://images.unsplash.com/photo-1756888195243-989af187ba67?q=70&w=900&auto=format&fit=crop"); }
+.story-btp { --story-image: url("https://images.unsplash.com/photo-1777181922137-53d605b2cec1?q=70&w=900&auto=format&fit=crop"); }
+.x-story-engins { --story-image: url("https://images.unsplash.com/photo-1709735133497-bbead76953a9?q=70&w=900&auto=format&fit=crop"); }
+@media (max-width: 640px) {
+  /* Repères du dessin technique plus grands sur téléphone */
+  .gb-mark { transform-box: fill-box; transform-origin: center; transform: scale(1.75); }
+  .gb-cap { font-size: 22px; }
+  .customer-story { min-height: 0; }
+}
+.marketing-band.band-light .kicker { color: #676e72; }
+
+
+/* ---------- 25. Guide, remorques, pages de service ---------- */
+/* 25.1 Vérification du gabarit */
+.checker { max-width: 980px; padding: 34px; background: var(--pale); border: 1px solid var(--border); }
+.checker .btn { margin-top: 22px; }
+.checker .form-note { margin-top: 22px; max-width: 760px; }
+.checker-result { margin-top: 26px; padding: 26px 28px; background: #fff; border-left: 6px solid var(--ink); }
+.checker-result.is-over { border-left-color: var(--yellow); }
+.checker-result h3 { margin: 0 0 14px; font-size: clamp(22px, 2.2vw, 28px); font-weight: 600; letter-spacing: -0.03em; }
+.checker-result p { margin: 12px 0 0; color: var(--body); max-width: 720px; }
+.checker-result .btn { margin-top: 22px; }
+.checker-list { list-style: none; margin: 0; padding: 0; }
+.checker-list li { padding: 9px 0 9px 26px; border-top: 1px solid var(--border); position: relative; color: var(--body); }
+.checker-list li::before { content: ""; position: absolute; left: 0; top: 16px; width: 12px; height: 12px; background: var(--border); }
+.checker-list li.over { color: var(--ink); font-weight: 600; }
+.checker-list li.over::before { background: var(--yellow); }
+
+/* 25.2 Check-list et lexique */
+.checklist { list-style: none; margin: 18px 0 0; padding: 0; }
+.checklist li { position: relative; padding: 10px 0 10px 30px; border-top: 1px solid var(--border); color: var(--body); line-height: 1.5; }
+.checklist li::before { content: ""; position: absolute; left: 0; top: 12px; width: 16px; height: 16px; border: 2px solid var(--ink); }
+.grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.x-print .actions .btn-light { background: var(--ink); color: #fff; }
+.glossary { margin: 0 0 40px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 56px; }
+.glossary > div { padding: 20px 0; border-top: 1px solid var(--border); }
+.glossary dt { font-weight: 600; font-size: 18px; letter-spacing: -0.02em; color: var(--ink); }
+.glossary dd { margin: 6px 0 0; color: var(--body); line-height: 1.65; }
+.table-note { margin-top: 18px; max-width: 820px; font-size: 14px; line-height: 1.6; color: var(--body); }
+.table-note a, .checker a:not(.btn), .faq a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.faq + .actions, .grid + .actions, .glossary + .actions { margin-top: 36px; }
+
+/* 25.3 Remorques : dessin au trait sur anthracite + fiche */
+.trailer-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.trailer-card { border: 1px solid var(--border); background: #fff; }
+.trailer-figure { background: var(--ink); padding: 26px 22px 14px; }
+.trailer-svg { display: block; width: 100%; height: auto; }
+.trailer-body { padding: 26px 28px 28px; }
+.trailer-body h3 { margin: 0 0 8px; font-size: 24px; font-weight: 600; letter-spacing: -0.03em; }
+.trailer-body p { color: var(--body); line-height: 1.6; }
+.trailer-body dl { margin: 18px 0 0; }
+.trailer-body dl > div { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 14px; padding: 12px 0; border-top: 1px solid var(--border); }
+.trailer-body dt { color: #676e72; font-size: 12px; font-weight: 600; letter-spacing: 0.13em; text-transform: uppercase; padding-top: 3px; }
+.trailer-body dd { margin: 0; color: var(--ink); line-height: 1.55; }
+
+/* 25.4 Étapes claires hors accueil : pas de titre de bandeau, donc pas de marge haute */
+.marketing-band.band-light > .timeline:first-child { margin-top: 0; }
+
+@media (max-width: 980px) {
+  .grid-4, .trailer-grid, .glossary { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 640px) {
+  .grid-4, .trailer-grid, .glossary { grid-template-columns: 1fr; }
+  .checker { padding: 20px 16px; }
+  .checker-result { padding: 20px 18px; }
+  .trailer-body dl > div { grid-template-columns: 1fr; gap: 4px; }
+}
+
+/* 25.5 Impression : la check-list seule, sur fond blanc */
+@media print {
+  .navbar, .topbar, .footer, .page-hero, .skip-link, .x-noprint, main > .section.dark, .contact-bar { display: none; }
+  body, .section, .section.alt { background: #fff; color: #000; }
+  .section { padding: 18px 0; }
+  main > .section:not(.x-print) { display: none; }
+  main:not(:has(.x-print)) > .section { display: block; }
+  .grid-4 { grid-template-columns: 1fr 1fr; }
+  .panel { break-inside: avoid; }
+}
+
+/* ---------- 26. Signes de la route : panneaux, plaque, règle, marque ---------- */
+/* 26.1 Panneaux directionnels */
+.sign-board { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; align-items: start; }
+.sign-panel { background: var(--ink); color: #fff; border-radius: 2px; padding: 8px; }
+.sign-panel > * { border: 2px solid #fff; }
+.sign-head { display: flex; align-items: center; gap: 16px; padding: 16px 20px; border-bottom: 0; }
+.sign-head h3 { margin: 0; color: #fff; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; }
+.sign-arrow { display: grid; place-items: center; width: 44px; height: 44px; background: var(--yellow); color: var(--ink); font-size: 26px; font-weight: 700; line-height: 1; }
+.sign-panel ul { list-style: none; margin: 0; padding: 4px 20px 8px; }
+.sign-panel li { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 14px; align-items: baseline; padding: 14px 0; border-top: 1px solid rgba(255, 255, 255, 0.22); }
+.sign-panel li:first-child { border-top: 0; }
+.sign-name { font-size: 25px; font-weight: 600; letter-spacing: -0.03em; line-height: 1.1; }
+.sign-km { grid-row: 1 / span 2; grid-column: 2; align-self: center; color: var(--yellow); font-size: 20px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.sign-ar { grid-column: 1; justify-self: start; margin-top: 5px; color: #b8c0c1; font-size: 18px; line-height: 1.3; }
+.sign-note { margin-top: 22px; max-width: 720px; color: #676e72; font-size: 14px; line-height: 1.6; }
+
+/* 26.2 Plaque « Convoi exceptionnel » */
+.ce-plate { position: relative; display: inline-grid; margin: 26px 0 4px; padding: 14px 30px 13px; background: var(--yellow); color: var(--ink); border: 3px solid var(--ink); outline: 2px solid var(--yellow); border-radius: 2px; text-align: center; text-transform: uppercase; font-weight: 700; line-height: 1.02; letter-spacing: 0.04em; }
+.ce-plate span { display: block; font-size: clamp(19px, 2.1vw, 30px); }
+.ce-plate i { position: absolute; width: 6px; height: 6px; border-radius: 50%; background: var(--ink); }
+.ce-plate i:nth-child(1) { top: 7px; left: 7px; } .ce-plate i:nth-child(2) { top: 7px; right: 7px; }
+.ce-plate i:nth-child(3) { bottom: 7px; left: 7px; } .ce-plate i:nth-child(4) { bottom: 7px; right: 7px; }
+.page-hero .ce-plate + p { margin-top: 18px; }
+
+/* 26.3 Règle graduée au bas des hauts de page */
+.page-hero { position: relative; }
+.page-hero::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 14px; pointer-events: none;
+  background:
+    repeating-linear-gradient(90deg, var(--yellow) 0 2px, transparent 2px 100px) 0 100% / 100% 14px no-repeat,
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.55) 0 1px, transparent 1px 10px) 0 100% / 100% 6px no-repeat;
+}
+
+/* 26.4 Marque géante au trait en pied de page */
+.footer { overflow: hidden; padding-bottom: 0; }
+.footer-mark { margin: 34px 0 -0.02em; text-align: center; white-space: nowrap; font-size: clamp(76px, 20.4vw, 320px); font-weight: 700; letter-spacing: -0.055em; line-height: 0.8; color: transparent; -webkit-text-stroke: 1px rgba(255, 255, 255, 0.2); user-select: none; }
+@supports not (-webkit-text-stroke: 1px #fff) { .footer-mark { color: rgba(255, 255, 255, 0.07); } }
+
+@media (max-width: 980px) { .sign-board { grid-template-columns: 1fr; gap: 16px; } }
+@media (max-width: 640px) { .sign-name { font-size: 22px; } .sign-head { padding: 14px 16px; } .sign-panel ul { padding: 4px 16px 8px; } }
+@media print { .footer-mark, .ce-plate { display: none; } }
+
+/* ---------- 27. Le convoi, le bon de livraison, les bornes ---------- */
+/* 27.1 Convoi au trait qui roule en tête du pied de page */
+.footer { padding-top: 0; }
+.footer-convoy { padding-top: 46px; margin-bottom: 58px; }
+.footer-convoy svg { display: block; width: 100%; height: auto; overflow: visible; }
+.cv-l { fill: var(--ink); stroke: #fff; stroke-width: 1.5; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.cv-l * { vector-effect: non-scaling-stroke; }
+.cv-y { fill: var(--yellow); stroke: none; }
+.cv-d path { fill: none; stroke: var(--yellow); stroke-width: 1.2; vector-effect: non-scaling-stroke; }
+.cv-g { fill: none; stroke: rgba(255, 255, 255, 0.55); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.cv-r { fill: none; stroke: rgba(255, 255, 255, 0.35); stroke-width: 1.5; stroke-dasharray: 26 20; vector-effect: non-scaling-stroke; }
+
+/* 27.2 Bon de livraison */
+.bl-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 0.92fr); gap: 72px; align-items: center; }
+.bl-lead { margin: 22px 0 26px; max-width: 520px; color: var(--body); font-size: 17px; line-height: 1.65; }
+.bl-wrap { position: relative; padding: 0 18px 18px 0; }
+.bl-wrap::before { content: ""; position: absolute; inset: 18px 0 0 18px; background: var(--yellow); }
+.bl-sheet { position: relative; background: #fff; border: 1.5px solid var(--ink); padding: 30px 32px 34px; transform: rotate(-1.2deg); }
+.bl-head { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 14px; padding-bottom: 18px; border-bottom: 3px solid var(--ink); margin-bottom: 8px; }
+.bl-brand { display: grid; gap: 3px; width: 26px; transform: skewX(-18deg); }
+.bl-brand b { display: block; height: 5px; background: var(--yellow); }
+.bl-brand b:nth-child(2) { width: 80%; } .bl-brand b:nth-child(3) { width: 60%; }
+.bl-title { color: var(--ink); font-size: 17px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+.bl-tag { border: 1px solid var(--ink); padding: 4px 9px; color: var(--ink); font-size: 11px; font-weight: 600; letter-spacing: 0.13em; text-transform: uppercase; }
+.bl-row { display: grid; grid-template-columns: 172px 1fr; align-items: end; gap: 12px; padding-top: 19px; }
+.bl-row span { color: #676e72; font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; }
+.bl-row i { display: block; border-bottom: 1px dotted #8a9396; height: 1px; margin-bottom: 3px; }
+.bl-res { padding-bottom: 8px; }
+.bl-sign { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 22px; }
+.bl-sign div { height: 92px; border: 1px solid var(--ink); padding: 9px 11px; }
+.bl-sign span { color: #676e72; font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; }
+.bl-stamp { position: absolute; right: 44px; bottom: 50px; padding: 7px 16px 6px; border: 3px solid var(--ink); outline: 1px solid var(--ink); outline-offset: 3px; color: var(--ink); background: rgba(242, 193, 43, 0.92); font-size: 22px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; transform: rotate(-9deg); }
+
+/* 27.3 Méthode : bornes kilométriques le long d'une ligne de route */
+.marketing-band.band-light .timeline-step { border-top: 2px dashed var(--ink); }
+.marketing-band.band-light .timeline-step strong {
+  display: grid; place-items: end center; width: 46px; min-width: 46px; height: 58px; padding: 0 0 9px; margin-top: -2px;
+  background: #fff; color: var(--ink); border: 1.5px solid var(--ink); border-top: 15px solid var(--yellow);
+  border-radius: 23px 23px 0 0; font-size: 15px; font-weight: 700; letter-spacing: 0;
+  box-shadow: 0 -1.5px 0 0 var(--ink);
+}
+
+@media (max-width: 980px) {
+  .bl-layout { grid-template-columns: 1fr; gap: 44px; }
+}
+@media (max-width: 640px) {
+  .footer-convoy { padding-top: 30px; margin-bottom: 40px; overflow: hidden; }
+  .footer-convoy svg { width: 250%; margin-left: -150%; }
+  .bl-sheet { padding: 22px 18px 26px; }
+  .bl-row { grid-template-columns: 118px 1fr; }
+  .bl-title { font-size: 14px; letter-spacing: 0.08em; }
+  .bl-stamp { right: 20px; bottom: 34px; font-size: 16px; padding: 5px 11px 4px; }
+  .bl-wrap { padding: 0 12px 12px 0; } .bl-wrap::before { inset: 12px 0 0 12px; }
+}
+@media print { .footer-convoy { display: none; } }
+
+/* ---------- 28. Détails d'atelier : sceau, panneaux, tableau, papier quadrillé, plaques ---------- */
+/* 28.1 Sceau « Nos camions, nos chauffeurs » */
+.seal { position: absolute; right: 4%; bottom: 138px; z-index: 2; width: 168px; transform: rotate(-11deg); pointer-events: none; }
+.seal svg { display: block; width: 100%; height: auto; }
+.seal-bg { fill: var(--yellow); }
+.seal-r { fill: none; stroke: var(--ink); stroke-width: 1.6; }
+.seal-t { fill: var(--ink); font-size: 15px; font-weight: 700; letter-spacing: 0.06em; }
+.seal-m rect { fill: var(--ink); }
+
+/* 28.2 Panneaux d'obstacles */
+.sg-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; border-top: 2px solid var(--ink); }
+.sg-card { padding: 34px 28px 30px 0; border-right: 1px solid var(--border); }
+.sg-card + .sg-card { padding-left: 28px; }
+.sg-card:last-child { border-right: 0; }
+.sg { display: block; width: 96px; height: 96px; margin-bottom: 24px; }
+.sg-ring { fill: #fff; stroke: var(--ink); stroke-width: 11; }
+.sg-tri { fill: var(--yellow); stroke: var(--ink); stroke-width: 8; stroke-linejoin: round; }
+.sg-f { fill: var(--ink); }
+.sg-l { fill: none; stroke: var(--ink); stroke-width: 4; stroke-linecap: square; }
+.sg-thick { stroke-width: 9; }
+.sg-card h3 { margin: 0 0 8px; font-size: 21px; font-weight: 600; letter-spacing: -0.03em; }
+.sg-card p { color: var(--body); line-height: 1.6; }
+
+/* 28.3 Tableau des trajets façon tableau des départs */
+.route-table-wrap { background: var(--ink); border-color: var(--ink); padding: 8px; }
+.route-table { border: 2px solid #fff; }
+.route-table th { background: var(--ink); color: var(--yellow); border-bottom: 2px solid #fff; }
+.route-table td, .route-table tr:nth-child(even) td { background: var(--ink); color: #dfe3e2; border-bottom-color: rgba(255, 255, 255, 0.2); }
+.route-table td strong { color: #fff; }
+.route-table tbody tr:last-child td { border-bottom: 0; }
+.route-table td:first-child strong::before { content: "→"; margin-right: 12px; color: var(--yellow); }
+
+/* 28.4 Papier quadrillé derrière les dessins techniques + cartouche */
+.gabarit-figure, .trailer-figure, .map-figure {
+  background-image: linear-gradient(rgba(255, 255, 255, 0.055) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.055) 1px, transparent 1px);
+  background-size: 28px 28px; background-position: -1px -1px;
+}
+.cartouche { display: grid; grid-template-columns: 1.3fr 1.5fr 0.8fr 0.6fr; margin-top: 18px; border: 1px solid rgba(255, 255, 255, 0.45); background: var(--ink); }
+.cartouche div { padding: 9px 12px 10px; border-right: 1px solid rgba(255, 255, 255, 0.45); }
+.cartouche div:last-child { border-right: 0; }
+.cartouche span { display: block; color: var(--muted-on-dark); font-size: 10px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; }
+.cartouche b { display: block; margin-top: 3px; color: #fff; font-size: 13px; font-weight: 600; }
+.mp-north path { fill: var(--yellow); }
+.mp-north text { fill: #fff; font-size: 15px; font-weight: 700; }
+
+/* 28.5 Route barrée (404) */
+.barrier { display: block; width: min(420px, 78%); height: auto; margin-bottom: 40px; }
+.bz-y { fill: var(--yellow); } .bz-k { fill: var(--ink); }
+.bz-b { stroke: #fff; stroke-width: 2; }
+.bz-p { fill: none; stroke: #fff; stroke-width: 6; stroke-linecap: square; }
+
+/* 28.6 Phrase manifeste */
+.manifesto { padding: 120px 0; }
+.manifesto .container { border-left: 6px solid var(--yellow); padding-left: clamp(22px, 4vw, 60px); }
+.section.dark .manifesto-q { max-width: 1100px; margin: 0; color: #fff; font-size: clamp(38px, 6.2vw, 98px); font-weight: 550; line-height: 1.02; letter-spacing: -0.055em; }
+.manifesto-q em { font-style: normal; box-shadow: inset 0 -0.14em 0 var(--yellow); }
+.section.dark .manifesto-c { margin-top: 34px; color: var(--yellow); font-size: 12px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; }
+
+/* 28.7 Suivi : les quatre moments le long d'un itinéraire */
+.section > .container > .timeline { gap: 0; border-top: 2px solid var(--ink); }
+.section > .container > .timeline .timeline-step { border: 0; border-radius: 0; background: none; padding: 40px 26px 0 0; min-height: 0; }
+.section > .container > .timeline .timeline-step::before { content: ""; position: absolute; left: 0; top: -10px; width: 18px; height: 18px; border-radius: 50%; background: #fff; border: 4px solid var(--ink); box-sizing: border-box; }
+.section > .container > .timeline .timeline-step:last-child::before { background: var(--yellow); border-radius: 0; }
+.section > .container > .timeline .timeline-step strong { background: none; min-width: 0; width: auto; height: auto; padding: 0; margin-bottom: 14px; justify-content: flex-start; color: #676e72; font-size: 12px; letter-spacing: 0.13em; }
+
+/* 28.8 Villes en plaques d'entrée d'agglomération */
+.city-card { border: 2px solid var(--ink); outline: 1px solid var(--ink); outline-offset: -7px; padding: 26px 24px 24px; background: #fff; }
+.city-card h3 { text-transform: uppercase; letter-spacing: 0.02em; font-size: 20px; font-weight: 700; }
+
+/* 28.9 Colis coté sur la page Contact */
+.crate { display: block; width: min(300px, 100%); height: auto; margin: 0 0 22px; }
+.cr-l { fill: none; stroke: var(--ink); stroke-width: 2; stroke-linejoin: round; }
+.cr-thin { stroke-width: 1; }
+.cr-d { fill: none; stroke: #b98f0f; stroke-width: 1.5; }
+.cr-t { fill: var(--ink); font-size: 17px; font-weight: 700; font-style: italic; }
+.cr-tag { fill: var(--yellow); stroke: var(--ink); stroke-width: 1.5; }
+.cr-tt { fill: var(--ink); font-size: 14px; font-weight: 700; }
+
+@media (max-width: 980px) {
+  .seal { display: none; }
+  .sg-grid { grid-template-columns: 1fr 1fr; }
+  .sg-card:nth-child(2) { border-right: 0; }
+  .sg-card:nth-child(3) { padding-left: 0; }
+  .sg-card:nth-child(n+3) { border-top: 1px solid var(--border); }
+  .section > .container > .timeline { border-top: 0; border-left: 2px solid var(--ink); margin-left: 8px; }
+  .section > .container > .timeline .timeline-step { padding: 0 0 34px 30px; }
+  .section > .container > .timeline .timeline-step::before { left: -10px; top: 0; }
+  .manifesto { padding: 80px 0; }
+}
+@media (max-width: 640px) {
+  .sg-grid { grid-template-columns: 1fr; }
+  .sg-card, .sg-card + .sg-card { padding: 26px 0; border-right: 0; border-top: 1px solid var(--border); }
+  .sg-card:first-child { border-top: 0; }
+  .sg { width: 76px; height: 76px; margin-bottom: 16px; }
+  .route-table tr:nth-child(n), .route-table tr:nth-child(even) { background: var(--ink); border-bottom-color: rgba(255, 255, 255, 0.2); }
+  .route-table tr:nth-child(n) td { background: transparent; color: #dfe3e2; }
+  .cartouche { grid-template-columns: 1fr 1fr; }
+  .cartouche div:nth-child(2) { border-right: 0; }
+  .cartouche div:nth-child(n+3) { border-top: 1px solid rgba(255, 255, 255, 0.45); }
+  .city-card { padding: 20px 16px 18px; } .city-card h3 { font-size: 16px; }
+}
+@media print { .seal, .manifesto { display: none; } }
+
+/* ---------- 29. Lot 4 : dessins, storyboard, sommaire, engagements ---------- */
+.lt-fill { fill: var(--ink); }
+.lt-chain { fill: none; stroke: var(--yellow); stroke-width: 3; stroke-dasharray: 9 4; }
+.gb-dim-y { fill: none; stroke: var(--yellow); stroke-width: 2; }
+.mp-port { fill: none; stroke: var(--yellow); stroke-width: 2; }
+
+/* 29.1 Storyboard */
+.sb-grid, .ph-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 20px; }
+.sb-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.sb svg, .ph svg { display: block; width: 100%; height: auto; background: #fff; border: 1.5px solid var(--ink); }
+.sb-l { fill: none; stroke: var(--ink); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.sb-w { fill: #fff; stroke: var(--ink); stroke-width: 2; }
+.sb-y { fill: var(--yellow); stroke: var(--ink); stroke-width: 2; stroke-linejoin: round; }
+.sb-d { fill: none; stroke: var(--ink); stroke-width: 1.5; stroke-dasharray: 10 8; }
+.sb-dim { fill: none; stroke: #b98f0f; stroke-width: 2; }
+.sb-k { fill: var(--ink); } .sb-c { fill: none; stroke: var(--yellow); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+.sb-n { display: inline-block; margin: 16px 0 8px; padding: 3px 8px; background: var(--ink); color: var(--yellow); font-size: 12px; font-weight: 700; letter-spacing: 0.1em; }
+.sb h3, .ph h3 { margin: 0 0 6px; font-size: 19px; font-weight: 600; letter-spacing: -0.02em; }
+.sb p, .ph p { margin: 0; color: var(--body); font-size: 15px; line-height: 1.55; }
+
+/* 29.2 Portes d'entrée */
+.door-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; border-top: 2px solid var(--ink); }
+.door { position: relative; display: block; padding: 30px 60px 34px 0; border-bottom: 1px solid var(--border); border-right: 1px solid var(--border); color: var(--ink); text-decoration: none; }
+.door + .door { padding-left: 28px; }
+.door:last-child { border-right: 0; }
+.door h3 { margin: 0 0 8px; font-size: 22px; font-weight: 600; letter-spacing: -0.03em; }
+.door p { margin: 0; color: var(--body); line-height: 1.55; }
+.door span { position: absolute; right: 22px; top: 30px; display: grid; place-items: center; width: 34px; height: 34px; background: var(--yellow); color: var(--ink); font-weight: 700; }
+.door:hover h3 { text-decoration: underline; text-decoration-color: var(--yellow); text-decoration-thickness: 3px; text-underline-offset: 5px; }
+.door:hover span { background: var(--ink); color: var(--yellow); }
+
+/* 29.3 Trois photos */
+.ph-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+.ph svg { margin-bottom: 18px; background: var(--ink); border-color: var(--ink); }
+.ph-v { fill: none; stroke: var(--yellow); stroke-width: 3; }
+.ph-s { fill: none; stroke: #fff; stroke-width: 2; }
+.ph-l { fill: none; stroke: rgba(255, 255, 255, 0.6); stroke-width: 1.5; }
+
+/* 29.4 Ce que nous ne promettons pas */
+.np-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; column-gap: 56px; border-top: 2px solid var(--ink); }
+.np-list li { display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 20px; padding: 28px 0; border-bottom: 1px solid var(--border); }
+.np-x { position: relative; width: 34px; height: 34px; border: 2px solid var(--ink); }
+.np-x::before, .np-x::after { content: ""; position: absolute; left: 50%; top: 50%; width: 30px; height: 2px; margin: -1px 0 0 -15px; background: var(--ink); transform: rotate(45deg); }
+.np-x::after { transform: rotate(-45deg); }
+.np-list h3 { margin: 0 0 6px; font-size: 21px; font-weight: 600; letter-spacing: -0.03em; }
+.np-list p { margin: 0; color: var(--body); line-height: 1.6; }
+
+/* 29.5 Sommaire de page */
+.toc { background: var(--ink); border-top: 1px solid rgba(255, 255, 255, 0.14); }
+.toc .container { display: flex; align-items: baseline; gap: 26px; padding-top: 16px; padding-bottom: 16px; }
+.toc span { flex: none; color: var(--yellow); font-size: 11px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; }
+.toc ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 26px; counter-reset: toc; }
+.toc a { color: #e4e7e6; font-size: 14px; text-decoration: none; }
+.toc a:hover { color: var(--yellow); text-decoration: underline; }
+.page-hero + .toc { margin-top: 0; }
+
+/* 29.6 Haut de page */
+.footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; }
+.footer-bottom .to-top { text-decoration: none; font-weight: 600; }
+.footer-bottom .to-top:hover { color: var(--yellow); }
+
+@media (max-width: 980px) {
+  .sb-grid { grid-template-columns: 1fr 1fr; }
+  .door-grid, .np-list { grid-template-columns: 1fr; }
+  .door, .door + .door { padding-left: 0; border-right: 0; }
+  .ph-grid { grid-template-columns: 1fr; }
+  .ph { display: grid; grid-template-columns: 150px minmax(0, 1fr); column-gap: 18px; align-items: start; }
+  .ph svg { grid-row: 1 / span 2; margin: 0; }
+  .ph h3 { align-self: end; }
+  .toc .container { flex-direction: column; gap: 8px; }
+}
+@media (max-width: 520px) { .sb-grid { grid-template-columns: 1fr; } .sb { display: grid; grid-template-columns: 130px minmax(0, 1fr); column-gap: 16px; } .sb svg { grid-row: 1 / span 3; } .sb-n { margin: 0 0 6px; justify-self: start; } .ph { grid-template-columns: 110px minmax(0, 1fr); } }
+@media print { .toc { display: none; } }
+
+/* ---------- 30. Accueil : demande rapide sous le bandeau ---------- */
+.quick { background: var(--yellow); border-bottom: 1.5px solid var(--ink); }
+.quick-form { display: grid; grid-template-columns: auto minmax(0, 1.2fr) minmax(0, 1.2fr) minmax(0, 0.55fr) auto; gap: 14px; align-items: end; padding-top: 22px; padding-bottom: 22px; }
+.quick-title { margin: 0 14px 12px 0; color: var(--ink); font-size: 21px; font-weight: 600; letter-spacing: -0.03em; white-space: nowrap; }
+.quick-field { display: grid; gap: 6px; min-width: 0; }
+.quick-field span { color: var(--ink); font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
+.quick-field input { width: 100%; height: 50px; padding: 0 14px; background: #fff; color: var(--ink); border: 1.5px solid var(--ink); border-radius: 2px; font: inherit; font-size: 16px; }
+.quick-field input::placeholder { color: #676e72; }
+.quick-field input:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+.quick-btn { height: 50px; padding: 0 22px; background: var(--ink); color: #fff; border: 1.5px solid var(--ink); border-radius: 2px; font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; white-space: nowrap; }
+.quick-btn:hover { background: #2a3134; }
+.quick-btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+@media (max-width: 1100px) { .quick-form { grid-template-columns: 1fr 1fr; } .quick-title { grid-column: 1 / -1; margin-bottom: 0; } .quick-btn { align-self: end; } }
+@media (max-width: 560px) { .quick-form { grid-template-columns: 1fr; } }
+@media print { .quick { display: none; } }
+
+/* ---------- 31. Écran d'ouverture ---------- */
+.intro { display: none; }
+.intro-on .intro { position: fixed; inset: 0; z-index: 9999; display: grid; place-items: center; padding: 24px; background: var(--ink); color: #fff; cursor: pointer; transition: transform .7s cubic-bezier(.7, 0, .2, 1); }
+.intro-on body { overflow: hidden; }
+.intro-done .intro { transform: translateY(-100%); }
+.intro-done body { overflow: auto; }
+.intro-off .intro { display: none !important; }
+.intro-in { display: grid; justify-items: center; gap: 30px; width: min(520px, 100%); }
+.intro-logo { display: flex; align-items: center; gap: 20px; }
+.intro-bars { display: grid; gap: 7px; width: 64px; transform: skewX(-18deg); }
+.intro-bars i { display: block; height: 13px; background: var(--yellow); transform-origin: left; animation: intro-bar .5s cubic-bezier(.2, .8, .2, 1) both; }
+.intro-bars i:nth-child(1) { width: 100%; animation-delay: .15s; }
+.intro-bars i:nth-child(2) { width: 80%; animation-delay: .27s; }
+.intro-bars i:nth-child(3) { width: 60%; animation-delay: .39s; }
+@keyframes intro-bar { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+.intro-word { overflow: hidden; }
+.intro-word b { display: block; font-size: clamp(38px, 9vw, 64px); font-weight: 700; letter-spacing: -.04em; line-height: 1; animation: intro-up .6s .45s cubic-bezier(.2, .8, .2, 1) both; }
+.intro-word small { display: block; margin-top: 8px; color: var(--yellow); font-size: clamp(11px, 2.4vw, 15px); font-weight: 600; letter-spacing: .52em; animation: intro-up .6s .6s cubic-bezier(.2, .8, .2, 1) both; }
+@keyframes intro-up { from { opacity: 0; transform: translateY(100%); } to { opacity: 1; transform: none; } }
+.intro-road { position: relative; width: 100%; height: 86px; overflow: hidden; border-bottom: 2px solid rgba(255, 255, 255, .55); -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); }
+.ir-dash { position: absolute; left: 0; right: -64px; bottom: 6px; height: 2px; background: repeating-linear-gradient(90deg, rgba(255, 255, 255, .4) 0 20px, transparent 20px 32px); animation: ir-road .45s linear infinite; }
+@keyframes ir-road { to { transform: translateX(-32px); } }
+.intro-rig { position: absolute; bottom: 0; left: -230px; width: 210px; height: auto; overflow: visible; animation: ir-drive 2.5s .25s both; }
+@keyframes ir-drive {
+  0% { left: -230px; animation-timing-function: cubic-bezier(.15, .7, .3, 1); }
+  48% { left: calc(50% - 105px); animation-timing-function: linear; }
+  70% { left: calc(50% - 98px); animation-timing-function: cubic-bezier(.6, 0, .9, .4); }
+  100% { left: calc(100% + 40px); }
+}
+.ir-body { animation: ir-bob .32s ease-in-out infinite alternate; }
+@keyframes ir-bob { from { transform: translateY(0); } to { transform: translateY(-1.2px); } }
+.ir-l { fill: var(--ink); stroke: #fff; stroke-width: 1.6; stroke-linejoin: round; stroke-linecap: round; }
+.ir-load { fill: var(--yellow); stroke: #fff; stroke-width: 1.6; }
+.ir-strap { fill: none; stroke: var(--ink); stroke-width: 2; }
+.ir-flag { fill: var(--yellow); }
+.ir-win { fill: rgba(255, 255, 255, .14); stroke: #fff; stroke-width: 1.2; }
+.ir-beacon { fill: var(--yellow); animation: ir-blink .5s steps(2, jump-none) infinite; }
+@keyframes ir-blink { 50% { fill: #fff; } }
+.iw { transform-box: fill-box; transform-origin: center; animation: ir-spin .38s linear infinite; }
+.iw-t { fill: var(--ink); stroke: #fff; stroke-width: 1.8; }
+.iw-h { fill: var(--yellow); }
+.iw-s { stroke: rgba(255, 255, 255, .7); stroke-width: 1.2; }
+@keyframes ir-spin { to { transform: rotate(360deg); } }
+.ir-smoke circle { fill: rgba(255, 255, 255, .28); transform-box: fill-box; transform-origin: center; animation: ir-puff 1s ease-out infinite; }
+.ir-smoke circle:nth-child(2) { animation-delay: .33s; } .ir-smoke circle:nth-child(3) { animation-delay: .66s; }
+@keyframes ir-puff { from { opacity: .9; transform: translate(0, 0) scale(.6); } to { opacity: 0; transform: translate(-16px, -10px) scale(1.6); } }
+.intro-tag { margin: 0; color: var(--muted-on-dark, #b8c0c1); font-size: 14px; letter-spacing: .04em; text-align: center; animation: intro-fade .6s .9s both; }
+@keyframes intro-fade { from { opacity: 0; } to { opacity: 1; } }
+.intro-skip { position: absolute; right: max(20px, env(safe-area-inset-right, 0px)); bottom: max(24px, env(safe-area-inset-bottom, 0px)); padding: 8px 14px; background: transparent; color: #fff; border: 1px solid rgba(255, 255, 255, .45); border-radius: 2px; font: 600 12px Inter, system-ui, sans-serif; letter-spacing: .14em; text-transform: uppercase; cursor: pointer; }
+@media (prefers-reduced-motion: reduce) { .intro { display: none !important; } }
+@media print { .intro { display: none !important; } }
+</style>
+    <script>/* Écran d'ouverture : une fois par visite, passable, désactivé si l'utilisateur limite les animations. */
+(function () {
+  var d = document.documentElement;
+  var seen = false;
+  try { seen = sessionStorage.getItem("econakl-intro") === "1"; } catch (e) {}
+  var calm = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (seen || calm) { d.classList.add("intro-off"); return; }
+  d.classList.add("intro-on");
+  try { sessionStorage.setItem("econakl-intro", "1"); } catch (e) {}
+  function end() { d.classList.add("intro-done"); setTimeout(function () { d.classList.add("intro-off"); d.classList.remove("intro-on"); }, 700); }
+  var t = setTimeout(end, 2550);
+  document.addEventListener("DOMContentLoaded", function () {
+    var el = document.querySelector(".intro");
+    if (el) el.addEventListener("click", function () { clearTimeout(t); end(); });
+  });
+  document.addEventListener("keydown", function k() { clearTimeout(t); end(); document.removeEventListener("keydown", k); });
+})();
+</script>
+    <script type="application/ld+json">
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://www.econakl.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Services",
+              "item": "https://www.econakl.com/services.html"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "name": "Transport exceptionnel et colis industriels au Maroc",
+          "description": "Transport lourd, convoi exceptionnel, matériel d’énergie et enlèvement au port au Maroc : étude d’itinéraire, autorisations, escorte et livraison sur site.",
+          "serviceType": "Transport lourd et exceptionnel",
+          "url": "https://www.econakl.com/services.html",
+          "provider": {
+            "@id": "https://www.econakl.com/#organization"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "Maroc"
+          }
+        }
+      ]
+    </script>
+      <link rel="stylesheet" href="./assets/ux.css" />
+  </head>
+  <body>
+    <div class="intro" aria-hidden="true"><div class="intro-in"><div class="intro-logo"><span class="intro-bars"><i></i><i></i><i></i></span><span class="intro-word"><b>ECONAKL</b><small>TRANSPORT</small></span></div><div class="intro-road"><svg class="intro-rig" viewBox="0 0 220 72" focusable="false"><g class="ir-body"><path class="ir-l" d="M6 50 H150 V46 H6 Z"/><rect class="ir-load" x="22" y="18" width="104" height="28"/><path class="ir-strap" d="M48 18 V46 M100 18 V46"/><rect class="ir-flag" x="6" y="12" width="10" height="8"/><path class="ir-l" d="M150 50 H212 V40 L204 22 H178 V50"/><path class="ir-win" d="M182 26 H202 L208 38 H182 Z"/><path class="ir-l" d="M174 50 V14 M171 14 h6"/><rect class="ir-beacon" x="186" y="16" width="10" height="5"/></g><g class="iw"><circle cx="24" cy="58" r="8.5" class="iw-t"/><circle cx="24" cy="58" r="3" class="iw-h"/><path class="iw-s" d="M24 50.5 V65.5 M16.5 58 H31.5"/></g><g class="iw"><circle cx="44" cy="58" r="8.5" class="iw-t"/><circle cx="44" cy="58" r="3" class="iw-h"/><path class="iw-s" d="M44 50.5 V65.5 M36.5 58 H51.5"/></g><g class="iw"><circle cx="126" cy="58" r="8.5" class="iw-t"/><circle cx="126" cy="58" r="3" class="iw-h"/><path class="iw-s" d="M126 50.5 V65.5 M118.5 58 H133.5"/></g><g class="iw"><circle cx="166" cy="58" r="8.5" class="iw-t"/><circle cx="166" cy="58" r="3" class="iw-h"/><path class="iw-s" d="M166 50.5 V65.5 M158.5 58 H173.5"/></g><g class="iw"><circle cx="196" cy="58" r="8.5" class="iw-t"/><circle cx="196" cy="58" r="3" class="iw-h"/><path class="iw-s" d="M196 50.5 V65.5 M188.5 58 H203.5"/></g><g class="ir-smoke"><circle cx="174" cy="9" r="3"/><circle cx="168" cy="5" r="4"/><circle cx="160" cy="2" r="5"/></g></svg><i class="ir-dash"></i></div><p class="intro-tag">Transport lourd et convoi exceptionnel au Maroc</p></div><button class="intro-skip" type="button" tabindex="-1">Passer</button></div>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+    <div class="site-shell">
+      <div class="topbar">Transport lourd, convoi exceptionnel et transit maritime partout au Maroc. Devis sur étude.</div>
+      <header class="navbar">
+        <div class="container nav-inner">
+          <div class="nav-pill">
+            <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand-text">ECONAKL <small>TRANSPORT</small><span class="sr-only">, accueil</span></span></a>
+            <nav class="nav-links" aria-label="Navigation principale">
+              <a href="./">Accueil</a>
+              <a href="./services.html">Services</a>
+              <a class="active" aria-current="page" href="./transit.html">Transit</a>
+              <a href="./network.html">Couverture</a>
+              <a href="./guide.html">Guide</a>
+              <a href="./tracking.html">Suivi</a>
+              <a href="./company.html">Société</a>
+              <a class="nav-cta" href="./contact.html#devis">Demander un devis</a>
+              <a class="lang-switch" href="./en/transit.html" hreflang="en" lang="en">EN</a>
+            </nav>
+          </div>
+          <div class="nav-actions">
+            <a class="btn btn-primary" href="./contact.html#devis">Demander un devis</a>
+          </div>
+        </div>
+      </header>
+
+      <main id="contenu" tabindex="-1">
+        <section class="page-hero">
+          <img class="page-bg" src="./assets/transit/hero-navire-portiques.webp" alt="" width="1600" height="1067" decoding="async" loading="eager" fetchpriority="high" />
+          <div class="container"><span class="eyebrow">Transit et consignation</span><h1>Transit et consignation maritime, du navire à votre site.</h1><p>Dédouanement, escale du navire, sortie du port et transport jusqu’à votre site : un seul interlocuteur suit votre marchandise, et nos camions assurent la livraison.</p></div>
+        </section>
+        <section class="section" id="prestations"><div class="container"><div class="section-header"><div><span class="kicker">Nos prestations</span><h2>Quatre métiers, une seule chaîne.</h2></div><p>Chaque opération est étudiée selon la marchandise, le port, le régime douanier et le lieu de livraison.</p></div><div class="grid grid-2"><article class="service-card"><img src="./assets/transit/documents-douane.webp" alt="Préparation de documents d’expédition" width="1200" height="1800" decoding="async" loading="lazy" /><div class="service-body"><span class="chip">01</span><h3>Dédouanement import et export</h3><p>Préparation et suivi des documents et des déclarations, jusqu’à la libération de votre marchandise.</p></div></article><article class="service-card"><img src="./assets/transit/navire-arrivee.webp" alt="Porte-conteneurs en approche du port" width="1200" height="800" decoding="async" loading="lazy" /><div class="service-body"><span class="chip">02</span><h3>Consignation de navires</h3><p>Représentation de l’armateur ou de l’affréteur pendant l’escale, de l’annonce d’arrivée au départ du navire.</p></div></article><article class="service-card"><img src="./assets/transit/chargement-conteneur.webp" alt="Chargement d’un conteneur à bord" width="1200" height="798" decoding="async" loading="lazy" /><div class="service-body"><span class="chip">03</span><h3>Enlèvement au port</h3><p>Sortie des conteneurs et des colis du terminal, à Casablanca, Tanger Med ou dans un autre port marocain.</p></div></article><article class="service-card"><img src="./assets/transit/camion-conteneur.webp" alt="Camion transportant un conteneur" width="1200" height="1599" decoding="async" loading="lazy" /><div class="service-body"><span class="chip">04</span><h3>Transport et livraison</h3><p>Acheminement jusqu’à votre site avec nos camions et nos chauffeurs, y compris pour les colis hors gabarit.</p></div></article></div></div></section>
+        <section class="section alt"><div class="container"><div class="section-header"><div><span class="kicker">Comment ça se passe</span><h2>Un dossier suivi de bout en bout.</h2></div><p>Vous savez à chaque étape où en est votre marchandise et ce qu’il reste à faire.</p></div><div class="timeline"><article class="timeline-step"><strong>01</strong><h3>Votre demande</h3><p>Marchandise, port, dates et lieu de livraison : nous étudions votre dossier et vous adressons un devis.</p></article><article class="timeline-step"><strong>02</strong><h3>Documents et formalités</h3><p>Vérification des documents, déclarations et suivi auprès des services concernés jusqu’à la mainlevée.</p></article><article class="timeline-step"><strong>03</strong><h3>Sortie du port</h3><p>Rendez-vous au terminal, enlèvement et chargement sur le camion adapté au colis.</p></article><article class="timeline-step"><strong>04</strong><h3>Livraison et clôture</h3><p>Transport jusqu’à votre site, bon de livraison signé et dossier complet remis.</p></article></div></div></section>
+        <section class="section" id="consignation"><div class="container"><div class="marketing-band band-port"><div class="section-header"><div><span class="kicker">Consignation maritime</span><h2>Armateurs et affréteurs : votre agent à l’escale.</h2></div><p>L’escale d’un navire se prépare avant son arrivée. Nous coordonnons les formalités, les services portuaires et les opérations à quai pour que le navire reparte dans les temps.</p></div><div class="grid grid-3"><article class="panel"><span class="chip">Escale</span><h3>Avant l’arrivée</h3><p>Avis d’arrivée, préparation de l’escale et formalités d’entrée du navire.</p></article><article class="panel"><span class="chip">À quai</span><h3>Pendant l’escale</h3><p>Coordination des services portuaires, de la manutention et des opérations à quai.</p></article><article class="panel"><span class="chip">Départ</span><h3>Après l’escale</h3><p>Formalités de sortie et compte rendu d’escale remis à l’armateur.</p></article></div></div></div></section>
+        <section class="section alt"><div class="container"><div class="section-header"><div><span class="kicker">Ce que nous prenons en charge</span><h2>De la palette au colis exceptionnel.</h2></div><p>Chaque marchandise a ses contraintes de manutention, de documents et de transport. Nous les étudions avant l’arrivée du navire.</p></div><div class="grid grid-3"><article class="panel"><span class="chip">Conteneurs</span><h3>Conteneurs 20’ et 40’</h3><p>Conteneurs secs, open top, flat rack et frigorifiques, à l’import comme à l’export.</p></article><article class="panel"><span class="chip">Hors gabarit</span><h3>Colis lourds et exceptionnels</h3><p>Pièces longues, larges ou lourdes, avec levage et convoi exceptionnel si nécessaire.</p></article><article class="panel"><span class="chip">Industrie</span><h3>Machines et lignes de production</h3><p>Équipements d’usine, pièces détachées et lignes industrielles complètes.</p></article><article class="panel"><span class="chip">Énergie</span><h3>Matériel d’énergie</h3><p>Transformateurs, structures solaires, câbles et équipements de centrales.</p></article><article class="panel"><span class="chip">BTP</span><h3>Engins de chantier</h3><p>Pelles, chargeuses, grues et matériel roulant ou non roulant.</p></article><article class="panel"><span class="chip">Divers</span><h3>Marchandises générales</h3><p>Palettes, caisses et lots groupés pour l’industrie et le commerce.</p></article></div></div></section>
+        <section class="section"><div class="container"><div class="section-header"><div><span class="kicker">Import et export</span><h2>Dans les deux sens, avec la même rigueur.</h2></div><p>Que votre marchandise arrive au Maroc ou en parte, le même interlocuteur suit le dossier du début à la fin.</p></div><div class="grid grid-2"><article class="service-card"><img src="./assets/transit/terminal-conteneurs.webp" alt="" width="1200" height="800" decoding="async" loading="lazy" /><div class="service-body"><span class="chip">Import</span><h3>Votre marchandise arrive au Maroc</h3><ul class="checklist"><li>Suivi de l’arrivée du navire</li><li>Dédouanement et mainlevée</li><li>Enlèvement au terminal</li><li>Livraison sur chantier, entrepôt ou usine</li></ul></div></article><article class="service-card"><img src="./assets/transit/portique-conteneurs.webp" alt="" width="1200" height="800" decoding="async" loading="lazy" /><div class="service-body"><span class="chip">Export</span><h3>Votre marchandise part du Maroc</h3><ul class="checklist"><li>Enlèvement sur votre site</li><li>Préparation des documents export</li><li>Formalités de sortie</li><li>Acheminement au port et remise au terminal</li></ul></div></article></div></div></section>
+        <section class="section alt"><div class="container"><div class="section-header"><div><span class="kicker">Avant de nous écrire</span><h2>Les documents qui accélèrent votre dossier.</h2></div><p>Envoyez ce que vous avez, même incomplet : nous vous dirons ce qui manque.</p></div><div class="grid grid-4"><article class="panel"><h3>La marchandise</h3><ul class="checklist"><li>Facture commerciale</li><li>Liste de colisage : colis, poids, dimensions</li><li>Fiche technique ou photos</li></ul></article><article class="panel"><h3>Le transport maritime</h3><ul class="checklist"><li>Connaissement (B/L)</li><li>Nom du navire et date d’arrivée prévue</li><li>Port de chargement ou de déchargement</li></ul></article><article class="panel"><h3>Les formalités</h3><ul class="checklist"><li>Certificat d’origine si nécessaire</li><li>Autorisations ou certificats selon le produit</li><li>Régime douanier souhaité</li></ul></article><article class="panel"><h3>La livraison</h3><ul class="checklist"><li>Adresse et contact sur place</li><li>Accès au site et moyen de déchargement</li><li>Date ou créneau souhaité</li></ul></article></div></div></section>
+        <section class="section"><div class="container"><div class="section-header"><div><span class="kicker">Questions fréquentes</span><h2>Les bonnes questions.</h2></div><p></p></div><div class="faq"><details><summary>Intervenez-vous dans tous les ports du Maroc ?</summary><p>Indiquez-nous le port de chargement ou de déchargement : nous vous confirmons notre intervention et les délais dès l’étude de votre dossier.</p></details><details><summary>Pouvez-vous gérer le dédouanement et la livraison ensemble ?</summary><p>Oui. Formalités, enlèvement au terminal, transport et livraison sont coordonnés dans le même dossier, avec nos propres camions pour la partie routière.</p></details><details><summary>Prenez-vous en charge les colis hors gabarit ?</summary><p>Oui. C’est notre métier de transporteur : étude d’itinéraire, choix de la remorque, autorisations et escorte si le colis l’exige.</p></details><details><summary>Combien coûte une opération de transit ?</summary><p>Le prix dépend de la marchandise, du port, du régime douanier et du lieu de livraison. Envoyez vos documents : nous vous adressons un devis détaillé.</p></details></div><div class="actions"><a class="btn btn-link" href="./services.html#port">Enlèvement au port</a><a class="btn btn-link" href="./convoi-exceptionnel.html">Convoi exceptionnel</a><a class="btn btn-link" href="./network.html#transitaires">Ports et transitaires</a></div></div></section>
+        <section class="section dark"><div class="container"><div class="section-header"><div><span class="kicker">Votre opération</span><h2>Un conteneur à sortir ? Une escale à préparer ?</h2></div><p>Envoyez vos documents ou décrivez votre opération : nous revenons vers vous avec les étapes et un devis.</p></div><div class="actions"><a class="btn btn-light" href="./contact.html#devis">Demander un devis</a></div></div></section>
+      </main>
+    </div>
+
+    <footer class="footer">
+      <div class="container footer-convoy" aria-hidden="true"><svg viewBox="0 0 1200 124" preserveAspectRatio="xMaxYMax meet" xmlns="http://www.w3.org/2000/svg" focusable="false"><g class="cv-l"><path d="M40 104 v-12 q0 -4 5 -5 l16 -3 l12 -13 q2 -2 5 -2 h26 q3 0 5 2 l11 13 l11 3 q5 1 5 6 v11 z"/><path d="M65 83 h46 M88 70 v13"/><circle cx="62" cy="104" r="8"/><circle cx="114" cy="104" r="8"/><rect class="cv-y" x="80" y="62" width="16" height="6"/><path d="M300 84 h490 l40 -18 h70 v8 h-62 l-40 18 h-498 z"/><path d="M312 92 v-4 M580 92 v-4"/><circle cx="330" cy="101" r="11"/><circle cx="330" cy="101" r="3"/><circle cx="357" cy="101" r="11"/><circle cx="357" cy="101" r="3"/><circle cx="384" cy="101" r="11"/><circle cx="384" cy="101" r="3"/><circle cx="411" cy="101" r="11"/><circle cx="411" cy="101" r="3"/><circle cx="438" cy="101" r="11"/><circle cx="438" cy="101" r="3"/><circle cx="465" cy="101" r="11"/><circle cx="465" cy="101" r="3"/><circle cx="492" cy="101" r="11"/><circle cx="492" cy="101" r="3"/><circle cx="519" cy="101" r="11"/><circle cx="519" cy="101" r="3"/><circle cx="546" cy="101" r="11"/><circle cx="546" cy="101" r="3"/><circle cx="573" cy="101" r="11"/><circle cx="573" cy="101" r="3"/><rect x="372" y="24" width="440" height="58" rx="29"/><path d="M430 24 v58"/><path d="M500 24 v58"/><path d="M570 24 v58"/><path d="M640 24 v58"/><path d="M710 24 v58"/><path d="M780 24 v58"/><path d="M452 82 l-8 2 h56 l-8 -2 M700 82 l-8 2 h56 l-8 -2"/><path d="M888 86 v-14 h62 v-46 q0 -4 4 -4 h48 q5 0 8 4 l22 34 q2 3 2 7 v35 h-16 M966 86 h28 M888 86 h4 M1012 60 h20 M1012 60 v-28 h-4 l0 0 M990 32 h22"/><path d="M960 22 v-8 h10 v8"/><circle cx="905" cy="99" r="13"/><circle cx="905" cy="99" r="4"/><circle cx="936" cy="99" r="13"/><circle cx="936" cy="99" r="4"/><circle cx="1010" cy="99" r="13"/><circle cx="1010" cy="99" r="4"/><path d="M1084 104 v-12 q0 -4 5 -5 l16 -3 l12 -13 q2 -2 5 -2 h26 q3 0 5 2 l11 13 l11 3 q5 1 5 6 v11 z"/><path d="M1109 83 h46 M1132 70 v13"/><circle cx="1106" cy="104" r="8"/><circle cx="1158" cy="104" r="8"/><rect class="cv-y" x="1124" y="62" width="16" height="6"/></g><rect class="cv-y" x="300" y="70" width="34" height="10"/><rect class="cv-y" x="1002" y="14" width="18" height="6"/><g class="cv-d"><path d="M372 10 h440 M372 4 v12 M812 4 v12"/></g><path class="cv-g" d="M0 113 h1200"/><path class="cv-r" d="M0 120 h1200"/></svg></div>
+      <div class="container footer-grid">
+        <div>
+          <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand-text">ECONAKL <small>TRANSPORT</small><span class="sr-only">, accueil</span></span></a>
+          <p>Transporteur basé à Casablanca : transport lourd et convoi exceptionnel partout au Maroc, avec nos propres camions.</p>
+        </div>
+        <div><h2 class="footer-title">Services</h2><ul><li><a href="./convoi-exceptionnel.html">Convoi exceptionnel</a></li><li><a href="./transport-engins.html">Transport d’engins</a></li><li><a href="./services.html#energie">Matériel d’énergie</a></li><li><a href="./services.html#port">Enlèvement au port</a></li><li><a href="./tracking.html">Suivi des transports</a></li><li><a href="./transit.html">Transit et consignation</a></li></ul></div>
+        <div><h2 class="footer-title">Couverture</h2><ul><li><a href="./network.html#villes">Villes desservies</a></li><li><a href="./network.html#trajets">Principaux trajets</a></li><li><a href="./network.html#transitaires">Transitaires</a></li></ul></div>
+        <div><h2 class="footer-title">Société</h2><ul><li><a href="./company.html">Qui sommes-nous</a></li><li><a href="./guide.html">Guide de préparation</a></li><li><a href="./remorques.html">Choisir sa remorque</a></li><li><a href="./contact.html#devis">Demander un devis</a></li><li><a href="./legal.html">Mentions légales</a></li><li><a href="https://econaklequipement.com/">Econakl Équipement : location de matériel</a></li></ul></div>
+        <div><h2 class="footer-title">Contact</h2><ul><li>Casablanca, Maroc</li><li><a href="mailto:contact@econakl.com">contact@econakl.com</a></li></ul></div>
+      </div>
+      <div class="container footer-bottom"><span>© 2026 Econakl. Tous droits réservés.</span><a class="to-top" href="#contenu">Haut de page ↑</a></div>
+      <div class="footer-mark" aria-hidden="true">ECONAKL</div>
+    </footer>
+    <nav class="contact-bar" aria-label="Contact rapide"><a class="is-primary" href="./contact.html#devis">Demander un devis</a><a href="mailto:contact@econakl.com">Écrire un e-mail</a></nav>
+    <script>/* ECONAKL Transport — petits outils de page (aucune dépendance).
+   1. Vérification indicative du gabarit : form[data-gabarit-check]
+      Limites : décret n° 2-10-421 (largeur 2,55 m, hauteur 4 m, longueur 16,50 m
+      pour un véhicule articulé, 40 t de poids total roulant).
+      Catégories autoroute : classification d'Autoroutes du Maroc.
+   2. Bouton d'impression : [data-print]
+   3. Pré-remplissage du formulaire de devis depuis l'adresse (?l=&w=&h=&p=) */
+(() => {
+  "use strict";
+  const doc = document;
+  const en = (doc.documentElement.lang || "fr").toLowerCase().startsWith("en");
+  const LIMITS = { longueur: 16.5, largeur: 2.55, hauteur: 4, poids: 40 };
+  const UNIT = { longueur: "m", largeur: "m", hauteur: "m", poids: "t" };
+
+  const t = en
+    ? {
+        names: { longueur: "Length", largeur: "Width", hauteur: "Height", poids: "Weight" },
+        over: (n, v, l) => `${n} ${v}: over the ${l} limit`,
+        ok: (n, v, l) => `${n} ${v}: within the ${l} limit`,
+        empty: "Enter at least one measurement of your cargo.",
+        exTitle: "Abnormal load: a permit is required",
+        okTitle: "Your cargo alone is within the road limits",
+        okText: "To be confirmed once loaded: the height of the trailer deck and the weight of the truck are added to those of the cargo.",
+        exText: "These limits apply to the loaded convoy. The height of the trailer deck and the weight of the truck are added to those of the cargo.",
+        cat: (c) => `On the motorway (Autoroutes du Maroc classification): category ${c}.`,
+        cta: "Request a quote with these measurements",
+        fmt: (v) => String(v),
+      }
+    : {
+        names: { longueur: "Longueur", largeur: "Largeur", hauteur: "Hauteur", poids: "Poids" },
+        over: (n, v, l) => `${n} ${v} : dépasse la limite de ${l}`,
+        ok: (n, v, l) => `${n} ${v} : dans la limite de ${l}`,
+        empty: "Indiquez au moins une mesure de votre colis.",
+        exTitle: "Transport exceptionnel : une autorisation est nécessaire",
+        okTitle: "Votre colis seul reste dans les limites routières",
+        okText: "À confirmer une fois chargé : la hauteur du plateau de la remorque et le poids du camion s’ajoutent à ceux du colis.",
+        exText: "Ces limites concernent le convoi chargé. La hauteur du plateau de la remorque et le poids du camion s’ajoutent à ceux du colis.",
+        cat: (c) => `Sur autoroute (classification d’Autoroutes du Maroc) : ${c === 1 ? "1re" : c + "e"} catégorie.`,
+        cta: "Demander un devis avec ces mesures",
+        fmt: (v) => String(v).replace(".", ","),
+      };
+
+  const num = (v) => {
+    const n = parseFloat(String(v || "").replace(",", "."));
+    return Number.isFinite(n) && n > 0 ? n : null;
+  };
+  const el = (tag, cls, text) => {
+    const e = doc.createElement(tag);
+    if (cls) e.className = cls;
+    if (text) e.textContent = text;
+    return e;
+  };
+
+  /* ---------- 1. Vérification du gabarit ---------- */
+  const check = doc.querySelector("[data-gabarit-check]");
+  if (check) {
+    const out = check.querySelector("[data-check-result]");
+    check.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const v = {};
+      Object.keys(LIMITS).forEach((k) => (v[k] = num(check.elements[k] && check.elements[k].value)));
+      out.hidden = false;
+      out.replaceChildren();
+      out.classList.remove("is-over", "is-ok");
+      if (!Object.values(v).some(Boolean)) {
+        out.append(el("p", "", t.empty));
+        return;
+      }
+      const over = Object.keys(LIMITS).filter((k) => v[k] && v[k] > LIMITS[k]);
+      out.classList.add(over.length ? "is-over" : "is-ok");
+      out.append(el("h3", "", over.length ? t.exTitle : t.okTitle));
+      const ul = el("ul", "checker-list");
+      Object.keys(LIMITS).forEach((k) => {
+        if (!v[k]) return;
+        const isOver = v[k] > LIMITS[k];
+        const txt = (isOver ? t.over : t.ok)(t.names[k], `${t.fmt(v[k])} ${UNIT[k]}`, `${t.fmt(LIMITS[k])} ${UNIT[k]}`);
+        ul.append(el("li", isOver ? "over" : "", txt));
+      });
+      out.append(ul);
+      if (over.length) {
+        // Catégorie autoroute : la plus élevée des trois mesures classées (longueur, largeur, masse)
+        const c = Math.max(
+          v.longueur ? (v.longueur > 26 ? 3 : v.longueur >= 18 ? 2 : 1) : 1,
+          v.largeur ? (v.largeur > 3.5 ? 3 : v.largeur >= 3 ? 2 : 1) : 1,
+          v.poids ? (v.poids > 70 ? 3 : v.poids >= 45 ? 2 : 1) : 1
+        );
+        out.append(el("p", "", t.cat(c)));
+      }
+      out.append(el("p", "", over.length ? t.exText : t.okText));
+      const q = new URLSearchParams();
+      if (v.longueur) q.set("l", v.longueur);
+      if (v.largeur) q.set("w", v.largeur);
+      if (v.hauteur) q.set("h", v.hauteur);
+      if (v.poids) q.set("p", v.poids);
+      const a = el("a", "btn btn-primary", t.cta);
+      a.href = `./contact.html?${q.toString()}#devis`;
+      out.append(a);
+    });
+  }
+
+  /* ---------- 2. Impression ---------- */
+  doc.querySelectorAll("[data-print]").forEach((b) => b.addEventListener("click", () => window.print()));
+
+  /* ---------- 3. Pré-remplissage du devis ---------- */
+  const quote = doc.querySelector("[data-quote-form]");
+  if (quote && window.location.search) {
+    const p = new URLSearchParams(window.location.search);
+    const map = { l: "longueur_m", w: "largeur_m", h: "hauteur_m", p: "poids_t" };
+    Object.keys(map).forEach((k) => {
+      const n = num(p.get(k));
+      const f = quote.elements[map[k]];
+      if (n && f && !f.value) f.value = n;
+    });
+  }
+})();
+</script>
+    <script>/* ECONAKL Transport — scripts du site.
+   1. Menu mobile accessible
+   2. Formulaire de demande de devis (validation + email pré-rempli vers contact@econakl.com)
+   Aucune animation, aucun observateur de défilement. Chaque bloc ne s'exécute que si
+   les éléments existent sur la page. */
+(() => {
+  "use strict";
+
+  const doc = document;
+  const body = doc.body;
+  const isEnglish = (doc.documentElement.lang || "").toLowerCase().startsWith("en");
+  const MAIL_TO = "contact@econakl.com";
+
+  /* ------------------------------------------------------------------
+     1. Menu mobile
+     - bouton placé AVANT les liens dans le DOM (Tab entre dans le menu)
+     - aria-expanded / aria-controls / libellé ouvrir-fermer
+     - menu fermé : liens masqués (visibility: hidden en CSS) et inert
+     - Échap ferme et rend le focus au bouton ; clic hors du menu ferme
+     - piège de focus léger : Tab boucle entre le bouton et les liens
+     ------------------------------------------------------------------ */
+  const nav = doc.querySelector(".navbar");
+  const navLinks = doc.querySelector(".nav-links");
+
+  if (nav && navLinks) {
+    const mobileQuery = window.matchMedia("(max-width: 980px)");
+    const labels = isEnglish
+      ? { open: "Open menu", close: "Close menu" }
+      : { open: "Ouvrir le menu", close: "Fermer le menu" };
+
+    navLinks.id = navLinks.id || "navigation-principale";
+    body.classList.add("has-mobile-nav");
+
+    // Le HTML peut déjà contenir le bouton : on le réutilise, sinon on le crée.
+    let toggle = nav.querySelector(".nav-toggle");
+    if (!toggle) {
+      toggle = doc.createElement("button");
+      toggle.className = "nav-toggle";
+      toggle.type = "button";
+    }
+    if (!toggle.querySelector(".nav-toggle-lines")) {
+      const lines = doc.createElement("span");
+      lines.className = "nav-toggle-lines";
+      lines.setAttribute("aria-hidden", "true");
+      toggle.appendChild(lines);
+    }
+    if (toggle.nextElementSibling !== navLinks) navLinks.parentNode.insertBefore(toggle, navLinks);
+    toggle.setAttribute("aria-controls", navLinks.id);
+
+    const isOpen = () => body.classList.contains("mobile-nav-open");
+    const focusables = () =>
+      [toggle, ...navLinks.querySelectorAll("a[href], button:not([disabled])")].filter(
+        (el) => el.offsetParent !== null || el === toggle
+      );
+
+    const sync = () => {
+      const open = isOpen();
+      toggle.setAttribute("aria-expanded", String(open));
+      toggle.setAttribute("aria-label", open ? labels.close : labels.open);
+      // Sur mobile, menu fermé = inaccessible au clavier et aux lecteurs d'écran.
+      if (mobileQuery.matches && !open) navLinks.setAttribute("inert", "");
+      else navLinks.removeAttribute("inert");
+    };
+
+    const openMenu = () => {
+      body.classList.add("mobile-nav-open");
+      sync();
+    };
+    const closeMenu = (returnFocus) => {
+      if (!isOpen()) return;
+      body.classList.remove("mobile-nav-open");
+      sync();
+      if (returnFocus) toggle.focus();
+    };
+
+    toggle.addEventListener("click", () => (isOpen() ? closeMenu(false) : openMenu()));
+
+    navLinks.addEventListener("click", (event) => {
+      if (event.target.closest("a")) closeMenu(false);
+    });
+
+    doc.addEventListener("click", (event) => {
+      if (isOpen() && !nav.contains(event.target)) closeMenu(false);
+    });
+
+    doc.addEventListener("keydown", (event) => {
+      if (!isOpen()) return;
+      if (event.key === "Escape") {
+        event.preventDefault();
+        closeMenu(true);
+        return;
+      }
+      if (event.key === "Tab") {
+        const items = focusables();
+        if (!items.length) return;
+        const first = items[0];
+        const last = items[items.length - 1];
+        if (event.shiftKey && doc.activeElement === first) {
+          event.preventDefault();
+          last.focus();
+        } else if (!event.shiftKey && doc.activeElement === last) {
+          event.preventDefault();
+          first.focus();
+        }
+      }
+    });
+
+    // Retour au format bureau : le menu redevient une barre normale.
+    const onBreakpoint = () => {
+      if (!mobileQuery.matches) body.classList.remove("mobile-nav-open");
+      sync();
+    };
+    if (mobileQuery.addEventListener) mobileQuery.addEventListener("change", onBreakpoint);
+    else if (mobileQuery.addListener) mobileQuery.addListener(onBreakpoint);
+
+    sync();
+  }
+
+  /* ------------------------------------------------------------------
+     2. Formulaire de devis
+     Formulaire structuré : form[data-quote-form] (champs de la spec 7.3 :
+     type_demande, nom, societe, fonction, email, telephone, pays,
+     cargo_description, nb_colis, longueur_m, largeur_m, hauteur_m, poids_t,
+     dimensions_inconnues, chargement, depart, depart_type, arrivee,
+     arrivee_type, date_dispo, date_souhaitee, besoins[], message,
+     consentement, entreprise_site [piège à robots]).
+     Compatible avec l'ancien form[data-contact-form] (name, email, scope, message).
+     Envoi : ouverture de la messagerie avec un email pré-rempli vers
+     contact@econakl.com (site statique, pas de service tiers).
+     ------------------------------------------------------------------ */
+  const form = doc.querySelector("[data-quote-form]") || doc.querySelector("[data-contact-form]");
+  if (!form) return;
+
+  const t = isEnglish
+    ? {
+        missing: "Please complete the required fields (*). They are outlined in red.",
+        dims: "Give at least one dimension or the weight, or tick the box if you don't have them yet.",
+        dates: "The requested delivery date must be on or after the availability date.",
+        ready:
+          "Your email app is opening with the request prepared. Send the email so that we receive it. If nothing opens, ",
+        readyLink: "click here",
+        readyEnd: ` or write to ${MAIL_TO}.`,
+        subject: "Quote request",
+        intro: "Hello Econakl,\n\nPlease find my transport request below.",
+        yes: "Yes",
+        sep: ": ",
+        unknown: "to be confirmed",
+      }
+    : {
+        missing: "Complétez les champs obligatoires (*). Ils sont signalés en rouge.",
+        dims: "Indiquez au moins une dimension ou le poids, ou cochez la case si vous ne les avez pas encore.",
+        dates: "La date de livraison souhaitée doit être postérieure ou égale à la date de disponibilité.",
+        ready:
+          "Votre messagerie s'ouvre avec la demande pré-remplie. Envoyez l'email pour que nous la recevions. Si rien ne s'ouvre, ",
+        readyLink: "cliquez ici",
+        readyEnd: ` ou écrivez à ${MAIL_TO}.`,
+        subject: "Demande de devis",
+        intro: "Bonjour Econakl,\n\nVoici ma demande de transport.",
+        yes: "Oui",
+        sep: " : ",
+        unknown: "à confirmer",
+      };
+
+  // Validation gérée ici, dans la langue de la page (pas les bulles du navigateur).
+  form.noValidate = true;
+
+  const status =
+    form.querySelector("[data-form-status]") ||
+    (() => {
+      const p = doc.createElement("p");
+      p.className = "form-status";
+      p.setAttribute("data-form-status", "");
+      const btn = form.querySelector('[type="submit"]');
+      form.insertBefore(p, btn || null);
+      return p;
+    })();
+  status.setAttribute("aria-live", "polite");
+
+  const field = (name) => form.elements.namedItem(name);
+  const SKIP = new Set(["access_key", "subject", "from_name", "entreprise_site", "consentement", "redirect", "botcheck"]);
+  const DIMS = ["longueur_m", "largeur_m", "hauteur_m", "poids_t"];
+
+  // Date minimale = aujourd'hui (date locale)
+  const today = (() => {
+    const d = new Date();
+    d.setMinutes(d.getMinutes() - d.getTimezoneOffset());
+    return d.toISOString().slice(0, 10);
+  })();
+  ["date_dispo", "date_souhaitee"].forEach((n) => {
+    const el = field(n);
+    if (el && el.type === "date" && !el.min) el.min = today;
+  });
+  const dispo = field("date_dispo");
+  const souhaitee = field("date_souhaitee");
+  if (dispo && souhaitee) {
+    dispo.addEventListener("change", () => {
+      souhaitee.min = dispo.value || today;
+    });
+  }
+
+  // Pré-sélection du type via ?type=partenaire
+  const typeParam = new URLSearchParams(window.location.search).get("type");
+  const typeSelect = field("type_demande");
+  if (typeParam && typeSelect && typeSelect.options) {
+    const match = [...typeSelect.options].find((o) => o.value === typeParam);
+    if (match) typeSelect.value = typeParam;
+  }
+
+  // Pré-remplissage depuis la demande rapide de l'accueil (?depart=…&arrivee=…&poids_t=…)
+  const quickParams = new URLSearchParams(window.location.search);
+  ["depart", "arrivee", "poids_t"].forEach((name) => {
+    const v = quickParams.get(name);
+    const el = field(name);
+    if (v && el && !el.value) el.value = v.slice(0, 120);
+  });
+
+  const showStatus = (content, isError) => {
+    status.textContent = "";
+    if (typeof content === "string") status.textContent = content;
+    else status.appendChild(content);
+    status.classList.add("is-visible");
+    status.classList.toggle("is-error", Boolean(isError));
+    // Erreur : annonce immédiate ; information : annonce polie
+    status.setAttribute("role", isError ? "alert" : "status");
+  };
+
+  const clearInvalid = (el) => {
+    el.removeAttribute("aria-invalid");
+  };
+  form.addEventListener("input", (e) => {
+    if (e.target.getAttribute && e.target.getAttribute("aria-invalid")) clearInvalid(e.target);
+    if (DIMS.includes(e.target.name) || e.target.name === "dimensions_inconnues") {
+      DIMS.forEach((n) => field(n) && clearInvalid(field(n)));
+    }
+  });
+  form.addEventListener("change", (e) => {
+    if (e.target.type === "checkbox" && e.target.getAttribute("aria-invalid")) clearInvalid(e.target);
+    if (e.target.name === "dimensions_inconnues") DIMS.forEach((n) => field(n) && clearInvalid(field(n)));
+  });
+
+  // Libellé lisible d'un champ, pour le corps de l'email
+  const labelOf = (el) => {
+    let text = "";
+    if (el.id) {
+      const l = form.querySelector(`label[for="${CSS.escape(el.id)}"]`);
+      if (l) text = l.textContent;
+    }
+    if (!text) {
+      const wrap = el.closest("label");
+      if (wrap) text = wrap.textContent;
+    }
+    if (!text) text = el.getAttribute("aria-label") || el.getAttribute("placeholder") || el.name;
+    return text.replace(/\s*\*\s*/g, " ").replace(/\s+/g, " ").trim();
+  };
+  const groupLabelOf = (el) => {
+    const group = el.closest(".field");
+    const gl = group && group.querySelector(".field-label");
+    return gl ? gl.textContent.trim() : labelOf(el);
+  };
+
+  const buildBody = () => {
+    const lines = [t.intro, ""];
+    let section = null;
+    const multi = new Map();
+    [...form.elements].forEach((el) => {
+      if (!el.name || SKIP.has(el.name) || el.disabled) return;
+      if (["hidden", "submit", "button", "reset", "file"].includes(el.type)) return;
+
+      const legend = el.closest("fieldset") && el.closest("fieldset").querySelector("legend");
+      const sectionName = legend ? legend.textContent.trim().toUpperCase() : null;
+      if (sectionName && sectionName !== section) {
+        section = sectionName;
+        lines.push("", `— ${section} —`);
+      }
+
+      if (el.type === "checkbox") {
+        if (!el.checked) return;
+        if (el.name.endsWith("[]") || form.querySelectorAll(`[name="${CSS.escape(el.name)}"]`).length > 1) {
+          const key = groupLabelOf(el);
+          if (!multi.has(key)) {
+            multi.set(key, []);
+            lines.push({ multi: key });
+          }
+          multi.get(key).push(labelOf(el));
+        } else {
+          lines.push(`${labelOf(el)}${t.sep}${t.yes}`);
+        }
+        return;
+      }
+      if (el.type === "radio" && !el.checked) return;
+
+      let value = String(el.value || "").trim();
+      if (el.tagName === "SELECT" && el.selectedIndex >= 0 && value) {
+        value = el.options[el.selectedIndex].text.trim();
+      }
+      if (!value) return;
+      if (el.tagName === "TEXTAREA") lines.push(`${labelOf(el)}${t.sep.trimEnd()}`, value);
+      else lines.push(`${labelOf(el)}${t.sep}${value}`);
+    });
+    return lines
+      .map((l) => (typeof l === "string" ? l : `${l.multi}${t.sep}${multi.get(l.multi).join(", ")}`))
+      .join("\n")
+      .replace(/\n{3,}/g, "\n\n")
+      .trim();
+  };
+
+  const buildSubject = () => {
+    const parts = [t.subject];
+    const type = typeSelect && typeSelect.value ? typeSelect.options[typeSelect.selectedIndex].text.trim() : "";
+    const scope = field("scope") && field("scope").value ? field("scope").value.trim() : "";
+    if (type || scope) parts.push(type || scope);
+    const dep = field("depart") && field("depart").value.trim();
+    const arr = field("arrivee") && field("arrivee").value.trim();
+    if (dep && arr) parts.push(`${dep} → ${arr}`);
+    const soc = (field("societe") && field("societe").value.trim()) || (field("nom") && field("nom").value.trim()) || (field("name") && field("name").value.trim());
+    if (soc) parts.push(soc);
+    return `Econakl — ${parts.join(" — ")}`;
+  };
+
+  // Secours si aucune messagerie ne s'ouvre : copier la demande dans le presse-papiers
+  const copyBtn = form.querySelector("[data-copy-quote]");
+  if (copyBtn && navigator.clipboard) {
+    copyBtn.addEventListener("click", () => {
+      const text = `${buildSubject()}\n\n${buildBody()}`;
+      navigator.clipboard.writeText(text).then(
+        () => showStatus(isEnglish ? `Request copied. Paste it into an email to ${MAIL_TO}.` : `Demande copiée. Collez-la dans un e-mail adressé à ${MAIL_TO}.`, false),
+        () => showStatus(isEnglish ? `Copy failed. Write to ${MAIL_TO}.` : `La copie a échoué. Écrivez à ${MAIL_TO}.`, true)
+      );
+    });
+  } else if (copyBtn) {
+    copyBtn.hidden = true;
+  }
+
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    // Piège à robots : rempli = envoi ignoré sans message
+    const hp = field("entreprise_site");
+    if (hp && hp.value) return;
+
+    form.querySelectorAll("[aria-invalid]").forEach(clearInvalid);
+
+    let valid = true;
+    let message = t.missing;
+
+    // Champs obligatoires et formats (email, téléphone, bornes numériques…)
+    [...form.elements].forEach((el) => {
+      if (!el.willValidate || el.type === "hidden" || el.name === "entreprise_site") return;
+      // Un champ obligatoire rempli uniquement d'espaces est vide
+      if (el.required && el.type !== "checkbox" && el.type !== "radio" && !String(el.value).trim()) {
+        el.setAttribute("aria-invalid", "true");
+        valid = false;
+        return;
+      }
+      // L'ordre des dates est vérifié plus bas, avec son propre message
+      if (el === souhaitee && el.validity.rangeUnderflow && !el.validity.badInput) return;
+      if (!el.checkValidity()) {
+        el.setAttribute("aria-invalid", "true");
+        valid = false;
+      }
+    });
+
+    // Au moins une dimension ou le poids, ou la case « je ne sais pas encore »
+    const dimFields = DIMS.map(field).filter(Boolean);
+    const unknown = field("dimensions_inconnues");
+    if (dimFields.length && unknown) {
+      const hasDim = dimFields.some((el) => String(el.value).trim());
+      if (!hasDim && !unknown.checked) {
+        dimFields.forEach((el) => el.setAttribute("aria-invalid", "true"));
+        if (valid) message = t.dims;
+        else message = `${t.missing} ${t.dims}`;
+        valid = false;
+      }
+    }
+
+    // Livraison souhaitée ≥ disponibilité
+    if (dispo && souhaitee && dispo.value && souhaitee.value && souhaitee.value < dispo.value) {
+      souhaitee.setAttribute("aria-invalid", "true");
+      message = valid ? t.dates : `${message} ${t.dates}`;
+      valid = false;
+    }
+
+    if (!valid) {
+      showStatus(message, true);
+      const firstInvalid = form.querySelector('[aria-invalid="true"]');
+      if (firstInvalid) firstInvalid.focus();
+      return;
+    }
+
+    const href = `mailto:${MAIL_TO}?subject=${encodeURIComponent(buildSubject())}&body=${encodeURIComponent(buildBody())}`;
+
+    // Confirmation honnête : l'email est préparé, il reste à l'envoyer.
+    const frag = doc.createDocumentFragment();
+    frag.append(t.ready);
+    const link = doc.createElement("a");
+    link.href = href;
+    link.textContent = t.readyLink;
+    frag.append(link, t.readyEnd);
+    showStatus(frag, false);
+
+    window.location.href = href;
+  });
+})();
+</script>
+  </body>
+</html>
